@@ -42,20 +42,6 @@
     "combined_rank":60.0
   },
   {
-    "symbol":"COR",
-    "name":"Cencora, Inc.",
-    "sector":"Healthcare",
-    "market_cap":58001694500,
-    "earnings_yield":7.62,
-    "return_on_capital":223.6,
-    "return_1d":0.08,
-    "return_1m":9.25,
-    "return_1y":-5.45,
-    "ey_rank":72.0,
-    "roc_rank":5.0,
-    "combined_rank":77.0
-  },
-  {
     "symbol":"BTI",
     "name":"British American Tobacco p.l.c.",
     "sector":"Consumer Defensive",
@@ -67,6 +53,20 @@
     "return_1y":6.6,
     "ey_rank":65.0,
     "roc_rank":12.0,
+    "combined_rank":77.0
+  },
+  {
+    "symbol":"COR",
+    "name":"Cencora, Inc.",
+    "sector":"Healthcare",
+    "market_cap":58001694500,
+    "earnings_yield":7.62,
+    "return_on_capital":223.6,
+    "return_1d":0.08,
+    "return_1m":9.25,
+    "return_1y":-5.45,
+    "ey_rank":72.0,
+    "roc_rank":5.0,
     "combined_rank":77.0
   },
   {
@@ -224,20 +224,6 @@
     "combined_rank":118.0
   },
   {
-    "symbol":"HLN",
-    "name":"Haleon plc",
-    "sector":"Healthcare",
-    "market_cap":33697040061,
-    "earnings_yield":6.17,
-    "return_on_capital":124.18,
-    "return_1d":0.32,
-    "return_1m":-5.4,
-    "return_1y":-3.67,
-    "ey_rank":112.0,
-    "roc_rank":11.0,
-    "combined_rank":123.0
-  },
-  {
     "symbol":"INTU",
     "name":"Intuit Inc.",
     "sector":"Technology",
@@ -249,6 +235,20 @@
     "return_1y":-58.04,
     "ey_rank":85.0,
     "roc_rank":38.0,
+    "combined_rank":123.0
+  },
+  {
+    "symbol":"HLN",
+    "name":"Haleon plc",
+    "sector":"Healthcare",
+    "market_cap":33697040061,
+    "earnings_yield":6.17,
+    "return_on_capital":124.18,
+    "return_1d":0.32,
+    "return_1m":-5.4,
+    "return_1y":-3.67,
+    "ey_rank":112.0,
+    "roc_rank":11.0,
     "combined_rank":123.0
   },
   {
@@ -672,20 +672,6 @@
     "combined_rank":190.5
   },
   {
-    "symbol":"IQV",
-    "name":"IQVIA Holdings Inc.",
-    "sector":"Healthcare",
-    "market_cap":38747979000,
-    "earnings_yield":4.34,
-    "return_on_capital":8207.14,
-    "return_1d":-0.69,
-    "return_1m":-10.63,
-    "return_1y":7.53,
-    "ey_rank":196.0,
-    "roc_rank":1.0,
-    "combined_rank":197.0
-  },
-  {
     "symbol":"BHP",
     "name":"BHP Group Limited",
     "sector":"Basic Materials",
@@ -697,6 +683,20 @@
     "return_1y":37.22,
     "ey_rank":18.0,
     "roc_rank":179.0,
+    "combined_rank":197.0
+  },
+  {
+    "symbol":"IQV",
+    "name":"IQVIA Holdings Inc.",
+    "sector":"Healthcare",
+    "market_cap":38747979000,
+    "earnings_yield":4.34,
+    "return_on_capital":8207.14,
+    "return_1d":-0.69,
+    "return_1m":-10.63,
+    "return_1y":7.53,
+    "ey_rank":196.0,
+    "roc_rank":1.0,
     "combined_rank":197.0
   },
   {
@@ -784,17 +784,17 @@
     "combined_rank":207.0
   },
   {
-    "symbol":"AMX",
-    "name":"Am\u00e9rica M\u00f3vil, S.A.B. de C.V.",
-    "sector":"Communication Services",
-    "market_cap":1125101130660,
-    "earnings_yield":11.28,
-    "return_on_capital":20.47,
-    "return_1d":-0.44,
-    "return_1m":3.59,
-    "return_1y":7.08,
-    "ey_rank":17.0,
-    "roc_rank":200.0,
+    "symbol":"CRM",
+    "name":"Salesforce, Inc.",
+    "sector":"Technology",
+    "market_cap":201675500000,
+    "earnings_yield":4.5,
+    "return_on_capital":91.27,
+    "return_1d":0.51,
+    "return_1m":-18.13,
+    "return_1y":-15.34,
+    "ey_rank":192.0,
+    "roc_rank":25.0,
     "combined_rank":217.0
   },
   {
@@ -812,17 +812,17 @@
     "combined_rank":217.0
   },
   {
-    "symbol":"CRM",
-    "name":"Salesforce, Inc.",
-    "sector":"Technology",
-    "market_cap":201675500000,
-    "earnings_yield":4.5,
-    "return_on_capital":91.27,
-    "return_1d":0.51,
-    "return_1m":-18.13,
-    "return_1y":-15.34,
-    "ey_rank":192.0,
-    "roc_rank":25.0,
+    "symbol":"AMX",
+    "name":"Am\u00e9rica M\u00f3vil, S.A.B. de C.V.",
+    "sector":"Communication Services",
+    "market_cap":1125101130660,
+    "earnings_yield":11.28,
+    "return_on_capital":20.47,
+    "return_1d":-0.44,
+    "return_1m":3.59,
+    "return_1y":7.08,
+    "ey_rank":17.0,
+    "roc_rank":200.0,
     "combined_rank":217.0
   },
   {
@@ -952,6 +952,20 @@
     "combined_rank":229.0
   },
   {
+    "symbol":"AMGN",
+    "name":"Amgen Inc.",
+    "sector":"Healthcare",
+    "market_cap":176092780000,
+    "earnings_yield":5.29,
+    "return_on_capital":48.59,
+    "return_1d":1.03,
+    "return_1m":4.92,
+    "return_1y":38.98,
+    "ey_rank":154.0,
+    "roc_rank":76.0,
+    "combined_rank":230.0
+  },
+  {
     "symbol":"SONY",
     "name":"Sony Group Corporation",
     "sector":"Technology",
@@ -966,18 +980,18 @@
     "combined_rank":230.0
   },
   {
-    "symbol":"AMGN",
-    "name":"Amgen Inc.",
-    "sector":"Healthcare",
-    "market_cap":176092780000,
-    "earnings_yield":5.29,
-    "return_on_capital":48.59,
-    "return_1d":1.03,
-    "return_1m":4.92,
-    "return_1y":38.98,
-    "ey_rank":154.0,
-    "roc_rank":76.0,
-    "combined_rank":230.0
+    "symbol":"B",
+    "name":"Barrick Mining Corporation",
+    "sector":"Basic Materials",
+    "market_cap":74339850000,
+    "earnings_yield":10.94,
+    "return_on_capital":17.63,
+    "return_1d":5.85,
+    "return_1m":-7.94,
+    "return_1y":-6.6,
+    "ey_rank":19.0,
+    "roc_rank":213.0,
+    "combined_rank":232.0
   },
   {
     "symbol":"MSFT",
@@ -1005,20 +1019,6 @@
     "return_1y":null,
     "ey_rank":168.0,
     "roc_rank":64.0,
-    "combined_rank":232.0
-  },
-  {
-    "symbol":"B",
-    "name":"Barrick Mining Corporation",
-    "sector":"Basic Materials",
-    "market_cap":74339850000,
-    "earnings_yield":10.94,
-    "return_on_capital":17.63,
-    "return_1d":5.85,
-    "return_1m":-7.94,
-    "return_1y":-6.6,
-    "ey_rank":19.0,
-    "roc_rank":213.0,
     "combined_rank":232.0
   },
   {
@@ -1050,20 +1050,6 @@
     "combined_rank":234.0
   },
   {
-    "symbol":"TEL",
-    "name":"TE Connectivity plc",
-    "sector":"Technology",
-    "market_cap":63828280000,
-    "earnings_yield":6.01,
-    "return_on_capital":34.36,
-    "return_1d":3.0,
-    "return_1m":-1.55,
-    "return_1y":-2.0,
-    "ey_rank":119.0,
-    "roc_rank":116.0,
-    "combined_rank":235.0
-  },
-  {
     "symbol":"AEM",
     "name":"Agnico Eagle Mines Limited",
     "sector":"Basic Materials",
@@ -1075,6 +1061,20 @@
     "return_1y":4.48,
     "ey_rank":59.0,
     "roc_rank":176.0,
+    "combined_rank":235.0
+  },
+  {
+    "symbol":"TEL",
+    "name":"TE Connectivity plc",
+    "sector":"Technology",
+    "market_cap":63828280000,
+    "earnings_yield":6.01,
+    "return_on_capital":34.36,
+    "return_1d":3.0,
+    "return_1m":-1.55,
+    "return_1y":-2.0,
+    "ey_rank":119.0,
+    "roc_rank":116.0,
     "combined_rank":235.0
   },
   {
@@ -1232,20 +1232,6 @@
     "combined_rank":247.0
   },
   {
-    "symbol":"MRVL",
-    "name":"Marvell Technology, Inc.",
-    "sector":"Technology",
-    "market_cap":67950120000,
-    "earnings_yield":4.63,
-    "return_on_capital":54.59,
-    "return_1d":7.34,
-    "return_1m":-44.15,
-    "return_1y":68.45,
-    "ey_rank":188.0,
-    "roc_rank":60.0,
-    "combined_rank":248.0
-  },
-  {
     "symbol":"WAB",
     "name":"Westinghouse Air Brake Technologies Corporation",
     "sector":"Industrials",
@@ -1257,6 +1243,20 @@
     "return_1y":43.71,
     "ey_rank":194.0,
     "roc_rank":54.0,
+    "combined_rank":248.0
+  },
+  {
+    "symbol":"MRVL",
+    "name":"Marvell Technology, Inc.",
+    "sector":"Technology",
+    "market_cap":67950120000,
+    "earnings_yield":4.63,
+    "return_on_capital":54.59,
+    "return_1d":7.34,
+    "return_1m":-44.15,
+    "return_1y":68.45,
+    "ey_rank":188.0,
+    "roc_rank":60.0,
     "combined_rank":248.0
   },
   {
@@ -1302,20 +1302,6 @@
     "combined_rank":251.0
   },
   {
-    "symbol":"E",
-    "name":"Eni S.p.A.",
-    "sector":"Energy",
-    "market_cap":48836506101,
-    "earnings_yield":17.45,
-    "return_on_capital":14.04,
-    "return_1d":2.1,
-    "return_1m":-10.33,
-    "return_1y":46.43,
-    "ey_rank":4.0,
-    "roc_rank":248.0,
-    "combined_rank":252.0
-  },
-  {
     "symbol":"TS",
     "name":"Tenaris S.A.",
     "sector":"Energy",
@@ -1327,6 +1313,20 @@
     "return_1y":43.08,
     "ey_rank":12.0,
     "roc_rank":240.0,
+    "combined_rank":252.0
+  },
+  {
+    "symbol":"E",
+    "name":"Eni S.p.A.",
+    "sector":"Energy",
+    "market_cap":48836506101,
+    "earnings_yield":17.45,
+    "return_on_capital":14.04,
+    "return_1d":2.1,
+    "return_1m":-10.33,
+    "return_1y":46.43,
+    "ey_rank":4.0,
+    "roc_rank":248.0,
     "combined_rank":252.0
   },
   {
@@ -1428,20 +1428,6 @@
     "combined_rank":263.0
   },
   {
-    "symbol":"CSCO",
-    "name":"Cisco Systems, Inc.",
-    "sector":"Technology",
-    "market_cap":451314010000,
-    "earnings_yield":3.69,
-    "return_on_capital":82.93,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":232.0,
-    "roc_rank":32.0,
-    "combined_rank":264.0
-  },
-  {
     "symbol":"NOC",
     "name":"Northrop Grumman Corporation",
     "sector":"Industrials",
@@ -1453,6 +1439,20 @@
     "return_1y":null,
     "ey_rank":118.0,
     "roc_rank":146.0,
+    "combined_rank":264.0
+  },
+  {
+    "symbol":"CSCO",
+    "name":"Cisco Systems, Inc.",
+    "sector":"Technology",
+    "market_cap":451314010000,
+    "earnings_yield":3.69,
+    "return_on_capital":82.93,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":232.0,
+    "roc_rank":32.0,
     "combined_rank":264.0
   },
   {
@@ -1470,20 +1470,6 @@
     "combined_rank":265.0
   },
   {
-    "symbol":"SAP",
-    "name":"SAP SE",
-    "sector":"Technology",
-    "market_cap":241059657366,
-    "earnings_yield":4.47,
-    "return_on_capital":49.33,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":193.0,
-    "roc_rank":73.0,
-    "combined_rank":266.0
-  },
-  {
     "symbol":"MDLZ",
     "name":"Mondelez International, Inc.",
     "sector":"Consumer Defensive",
@@ -1495,6 +1481,20 @@
     "return_1y":null,
     "ey_rank":213.0,
     "roc_rank":53.0,
+    "combined_rank":266.0
+  },
+  {
+    "symbol":"SAP",
+    "name":"SAP SE",
+    "sector":"Technology",
+    "market_cap":241059657366,
+    "earnings_yield":4.47,
+    "return_on_capital":49.33,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":193.0,
+    "roc_rank":73.0,
     "combined_rank":266.0
   },
   {
@@ -1624,20 +1624,6 @@
     "combined_rank":276.5
   },
   {
-    "symbol":"MPLX",
-    "name":"MPLX Lp",
-    "sector":"Energy",
-    "market_cap":54384030000,
-    "earnings_yield":7.58,
-    "return_on_capital":20.07,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":74.0,
-    "roc_rank":203.0,
-    "combined_rank":277.0
-  },
-  {
     "symbol":"BIIB",
     "name":"Biogen Inc.",
     "sector":"Healthcare",
@@ -1649,6 +1635,20 @@
     "return_1y":null,
     "ey_rank":79.0,
     "roc_rank":198.0,
+    "combined_rank":277.0
+  },
+  {
+    "symbol":"MPLX",
+    "name":"MPLX Lp",
+    "sector":"Energy",
+    "market_cap":54384030000,
+    "earnings_yield":7.58,
+    "return_on_capital":20.07,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":74.0,
+    "roc_rank":203.0,
     "combined_rank":277.0
   },
   {
@@ -1736,20 +1736,6 @@
     "combined_rank":284.0
   },
   {
-    "symbol":"KO",
-    "name":"The Coca-Cola Company",
-    "sector":"Consumer Defensive",
-    "market_cap":300822730000,
-    "earnings_yield":5.23,
-    "return_on_capital":31.8,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":158.0,
-    "roc_rank":128.0,
-    "combined_rank":286.0
-  },
-  {
     "symbol":"TDY",
     "name":"Teledyne Technologies Incorporated",
     "sector":"Technology",
@@ -1761,6 +1747,20 @@
     "return_1y":null,
     "ey_rank":199.0,
     "roc_rank":87.0,
+    "combined_rank":286.0
+  },
+  {
+    "symbol":"KO",
+    "name":"The Coca-Cola Company",
+    "sector":"Consumer Defensive",
+    "market_cap":300822730000,
+    "earnings_yield":5.23,
+    "return_on_capital":31.8,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":158.0,
+    "roc_rank":128.0,
     "combined_rank":286.0
   },
   {
@@ -1778,20 +1778,6 @@
     "combined_rank":286.5
   },
   {
-    "symbol":"EC",
-    "name":"Ecopetrol S.A.",
-    "sector":"Energy",
-    "market_cap":77733931486628,
-    "earnings_yield":14.47,
-    "return_on_capital":11.05,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":6.0,
-    "roc_rank":283.0,
-    "combined_rank":289.0
-  },
-  {
     "symbol":"DAL",
     "name":"Delta Air Lines, Inc.",
     "sector":"Industrials",
@@ -1803,6 +1789,20 @@
     "return_1y":null,
     "ey_rank":45.0,
     "roc_rank":244.0,
+    "combined_rank":289.0
+  },
+  {
+    "symbol":"EC",
+    "name":"Ecopetrol S.A.",
+    "sector":"Energy",
+    "market_cap":77733931486628,
+    "earnings_yield":14.47,
+    "return_on_capital":11.05,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":6.0,
+    "roc_rank":283.0,
     "combined_rank":289.0
   },
   {
@@ -1904,20 +1904,6 @@
     "combined_rank":300.0
   },
   {
-    "symbol":"SYY",
-    "name":"Sysco Corporation",
-    "sector":"Consumer Defensive",
-    "market_cap":39680552760,
-    "earnings_yield":5.66,
-    "return_on_capital":25.59,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":135.0,
-    "roc_rank":167.0,
-    "combined_rank":302.0
-  },
-  {
     "symbol":"DHI",
     "name":"D.R. Horton, Inc.",
     "sector":"Consumer Cyclical",
@@ -1929,6 +1915,20 @@
     "return_1y":null,
     "ey_rank":44.0,
     "roc_rank":258.0,
+    "combined_rank":302.0
+  },
+  {
+    "symbol":"SYY",
+    "name":"Sysco Corporation",
+    "sector":"Consumer Defensive",
+    "market_cap":39680552760,
+    "earnings_yield":5.66,
+    "return_on_capital":25.59,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":135.0,
+    "roc_rank":167.0,
     "combined_rank":302.0
   },
   {
@@ -1988,20 +1988,6 @@
     "combined_rank":307.0
   },
   {
-    "symbol":"T",
-    "name":"AT&T Inc.",
-    "sector":"Communication Services",
-    "market_cap":178077960000,
-    "earnings_yield":10.13,
-    "return_on_capital":11.36,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":30.0,
-    "roc_rank":277.0,
-    "combined_rank":307.0
-  },
-  {
     "symbol":"AAPL",
     "name":"Apple Inc.",
     "sector":"Technology",
@@ -2013,6 +1999,20 @@
     "return_1y":null,
     "ey_rank":265.0,
     "roc_rank":42.0,
+    "combined_rank":307.0
+  },
+  {
+    "symbol":"T",
+    "name":"AT&T Inc.",
+    "sector":"Communication Services",
+    "market_cap":178077960000,
+    "earnings_yield":10.13,
+    "return_on_capital":11.36,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":30.0,
+    "roc_rank":277.0,
     "combined_rank":307.0
   },
   {
@@ -2030,20 +2030,6 @@
     "combined_rank":307.0
   },
   {
-    "symbol":"SNY",
-    "name":"Sanofi",
-    "sector":"Healthcare",
-    "market_cap":100669102084,
-    "earnings_yield":6.0,
-    "return_on_capital":22.01,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":120.0,
-    "roc_rank":189.0,
-    "combined_rank":309.0
-  },
-  {
     "symbol":"BKR",
     "name":"Baker Hughes Company",
     "sector":"Energy",
@@ -2055,6 +2041,20 @@
     "return_1y":null,
     "ey_rank":101.0,
     "roc_rank":208.0,
+    "combined_rank":309.0
+  },
+  {
+    "symbol":"SNY",
+    "name":"Sanofi",
+    "sector":"Healthcare",
+    "market_cap":100669102084,
+    "earnings_yield":6.0,
+    "return_on_capital":22.01,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":120.0,
+    "roc_rank":189.0,
     "combined_rank":309.0
   },
   {
@@ -2212,20 +2212,6 @@
     "combined_rank":325.5
   },
   {
-    "symbol":"MMM",
-    "name":"3M Company",
-    "sector":"Industrials",
-    "market_cap":85541429839,
-    "earnings_yield":5.33,
-    "return_on_capital":24.12,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":149.0,
-    "roc_rank":177.0,
-    "combined_rank":326.0
-  },
-  {
     "symbol":"FCX",
     "name":"Freeport-McMoRan Inc.",
     "sector":"Basic Materials",
@@ -2254,6 +2240,20 @@
     "combined_rank":326.0
   },
   {
+    "symbol":"MMM",
+    "name":"3M Company",
+    "sector":"Industrials",
+    "market_cap":85541429839,
+    "earnings_yield":5.33,
+    "return_on_capital":24.12,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":149.0,
+    "roc_rank":177.0,
+    "combined_rank":326.0
+  },
+  {
     "symbol":"JD",
     "name":"JD.com, Inc.",
     "sector":"Consumer Cyclical",
@@ -2268,20 +2268,6 @@
     "combined_rank":327.0
   },
   {
-    "symbol":"OKE",
-    "name":"ONEOK, Inc.",
-    "sector":"Energy",
-    "market_cap":45922800000,
-    "earnings_yield":7.97,
-    "return_on_capital":12.72,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":64.0,
-    "roc_rank":264.0,
-    "combined_rank":328.0
-  },
-  {
     "symbol":"CMI",
     "name":"Cummins Inc.",
     "sector":"Industrials",
@@ -2293,6 +2279,20 @@
     "return_1y":null,
     "ey_rank":134.0,
     "roc_rank":194.0,
+    "combined_rank":328.0
+  },
+  {
+    "symbol":"OKE",
+    "name":"ONEOK, Inc.",
+    "sector":"Energy",
+    "market_cap":45922800000,
+    "earnings_yield":7.97,
+    "return_on_capital":12.72,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":64.0,
+    "roc_rank":264.0,
     "combined_rank":328.0
   },
   {
@@ -2324,20 +2324,6 @@
     "combined_rank":329.0
   },
   {
-    "symbol":"VG",
-    "name":"Venture Global, Inc.",
-    "sector":"Energy",
-    "market_cap":16545320000,
-    "earnings_yield":9.81,
-    "return_on_capital":9.85,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":33.0,
-    "roc_rank":297.0,
-    "combined_rank":330.0
-  },
-  {
     "symbol":"DIS",
     "name":"The Walt Disney Company",
     "sector":"Communication Services",
@@ -2349,6 +2335,20 @@
     "return_1y":null,
     "ey_rank":107.0,
     "roc_rank":223.0,
+    "combined_rank":330.0
+  },
+  {
+    "symbol":"VG",
+    "name":"Venture Global, Inc.",
+    "sector":"Energy",
+    "market_cap":16545320000,
+    "earnings_yield":9.81,
+    "return_on_capital":9.85,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":33.0,
+    "roc_rank":297.0,
     "combined_rank":330.0
   },
   {
@@ -2408,20 +2408,6 @@
     "combined_rank":333.5
   },
   {
-    "symbol":"REGN",
-    "name":"Regeneron Pharmaceuticals, Inc.",
-    "sector":"Healthcare",
-    "market_cap":80737602000,
-    "earnings_yield":6.57,
-    "return_on_capital":15.1,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":93.0,
-    "roc_rank":241.0,
-    "combined_rank":334.0
-  },
-  {
     "symbol":"PSX",
     "name":"Phillips 66",
     "sector":"Energy",
@@ -2433,6 +2419,20 @@
     "return_1y":null,
     "ey_rank":53.0,
     "roc_rank":281.0,
+    "combined_rank":334.0
+  },
+  {
+    "symbol":"REGN",
+    "name":"Regeneron Pharmaceuticals, Inc.",
+    "sector":"Healthcare",
+    "market_cap":80737602000,
+    "earnings_yield":6.57,
+    "return_on_capital":15.1,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":93.0,
+    "roc_rank":241.0,
     "combined_rank":334.0
   },
   {
@@ -2448,20 +2448,6 @@
     "ey_rank":327.5,
     "roc_rank":7.0,
     "combined_rank":334.5
-  },
-  {
-    "symbol":"LH",
-    "name":"Labcorp Holdings Inc.",
-    "sector":"Healthcare",
-    "market_cap":20873216000,
-    "earnings_yield":4.96,
-    "return_on_capital":25.69,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":172.0,
-    "roc_rank":166.0,
-    "combined_rank":338.0
   },
   {
     "symbol":"EPD",
@@ -2492,18 +2478,18 @@
     "combined_rank":338.0
   },
   {
-    "symbol":"UNP",
-    "name":"Union Pacific Corporation",
-    "sector":"Industrials",
-    "market_cap":137057100000,
-    "earnings_yield":6.25,
-    "return_on_capital":16.38,
+    "symbol":"LH",
+    "name":"Labcorp Holdings Inc.",
+    "sector":"Healthcare",
+    "market_cap":20873216000,
+    "earnings_yield":4.96,
+    "return_on_capital":25.69,
     "return_1d":null,
     "return_1m":null,
     "return_1y":null,
-    "ey_rank":108.0,
-    "roc_rank":231.0,
-    "combined_rank":339.0
+    "ey_rank":172.0,
+    "roc_rank":166.0,
+    "combined_rank":338.0
   },
   {
     "symbol":"MDT",
@@ -2517,6 +2503,20 @@
     "return_1y":null,
     "ey_rank":161.0,
     "roc_rank":178.0,
+    "combined_rank":339.0
+  },
+  {
+    "symbol":"UNP",
+    "name":"Union Pacific Corporation",
+    "sector":"Industrials",
+    "market_cap":137057100000,
+    "earnings_yield":6.25,
+    "return_on_capital":16.38,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":108.0,
+    "roc_rank":231.0,
     "combined_rank":339.0
   },
   {
@@ -2604,20 +2604,6 @@
     "combined_rank":343.0
   },
   {
-    "symbol":"STX",
-    "name":"Seagate Technology Holdings plc",
-    "sector":"Technology",
-    "market_cap":179615040000,
-    "earnings_yield":2.19,
-    "return_on_capital":72.69,
-    "return_1d":null,
-    "return_1m":null,
-    "return_1y":null,
-    "ey_rank":298.5,
-    "roc_rank":45.0,
-    "combined_rank":343.5
-  },
-  {
     "symbol":"WAT",
     "name":"Waters Corporation",
     "sector":"Healthcare",
@@ -2632,18 +2618,18 @@
     "combined_rank":343.5
   },
   {
-    "symbol":"XOM",
-    "name":"Exxonmobil Holdings Corporation",
-    "sector":"Energy",
-    "market_cap":518063700000,
-    "earnings_yield":7.6,
-    "return_on_capital":11.77,
+    "symbol":"STX",
+    "name":"Seagate Technology Holdings plc",
+    "sector":"Technology",
+    "market_cap":179615040000,
+    "earnings_yield":2.19,
+    "return_on_capital":72.69,
     "return_1d":null,
     "return_1m":null,
     "return_1y":null,
-    "ey_rank":73.0,
-    "roc_rank":272.0,
-    "combined_rank":345.0
+    "ey_rank":298.5,
+    "roc_rank":45.0,
+    "combined_rank":343.5
   },
   {
     "symbol":"CVE",
@@ -2660,17 +2646,17 @@
     "combined_rank":345.0
   },
   {
-    "symbol":"LHX",
-    "name":"L3Harris Technologies, Inc.",
-    "sector":"Industrials",
-    "market_cap":57059552000,
-    "earnings_yield":3.76,
-    "return_on_capital":33.95,
+    "symbol":"XOM",
+    "name":"Exxonmobil Holdings Corporation",
+    "sector":"Energy",
+    "market_cap":518063700000,
+    "earnings_yield":7.6,
+    "return_on_capital":11.77,
     "return_1d":null,
     "return_1m":null,
     "return_1y":null,
-    "ey_rank":227.0,
-    "roc_rank":118.0,
+    "ey_rank":73.0,
+    "roc_rank":272.0,
     "combined_rank":345.0
   },
   {
@@ -2702,18 +2688,18 @@
     "combined_rank":345.0
   },
   {
-    "symbol":"BP",
-    "name":"BP p.l.c.",
-    "sector":"Energy",
-    "market_cap":90221489775,
-    "earnings_yield":10.23,
-    "return_on_capital":7.19,
+    "symbol":"LHX",
+    "name":"L3Harris Technologies, Inc.",
+    "sector":"Industrials",
+    "market_cap":57059552000,
+    "earnings_yield":3.76,
+    "return_on_capital":33.95,
     "return_1d":null,
     "return_1m":null,
     "return_1y":null,
-    "ey_rank":28.0,
-    "roc_rank":318.0,
-    "combined_rank":346.0
+    "ey_rank":227.0,
+    "roc_rank":118.0,
+    "combined_rank":345.0
   },
   {
     "symbol":"WDS",
@@ -2741,6 +2727,20 @@
     "return_1y":null,
     "ey_rank":204.0,
     "roc_rank":142.0,
+    "combined_rank":346.0
+  },
+  {
+    "symbol":"BP",
+    "name":"BP p.l.c.",
+    "sector":"Energy",
+    "market_cap":90221489775,
+    "earnings_yield":10.23,
+    "return_on_capital":7.19,
+    "return_1d":null,
+    "return_1m":null,
+    "return_1y":null,
+    "ey_rank":28.0,
+    "roc_rank":318.0,
     "combined_rank":346.0
   },
   {
@@ -2786,17 +2786,17 @@
     "combined_rank":350.0
   },
   {
-    "symbol":"RCL",
-    "name":"Royal Caribbean Cruises Ltd.",
-    "sector":"Consumer Cyclical",
-    "market_cap":75587320000,
-    "earnings_yield":5.44,
-    "return_on_capital":18.42,
+    "symbol":"VZ",
+    "name":"Verizon Communications Inc.",
+    "sector":"Communication Services",
+    "market_cap":172124980000,
+    "earnings_yield":8.77,
+    "return_on_capital":9.52,
     "return_1d":null,
     "return_1m":null,
     "return_1y":null,
-    "ey_rank":144.0,
-    "roc_rank":207.0,
+    "ey_rank":50.0,
+    "roc_rank":301.0,
     "combined_rank":351.0
   }
 ]
