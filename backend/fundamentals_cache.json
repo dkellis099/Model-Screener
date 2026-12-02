@@ -4689,7 +4689,7 @@
     "total_current_liabilities": 5126390000,
     "intangible_assets": 18234000,
     "goodwill": 142624000,
-    "fetched_at": "2026-11-01T18:45:19.299833Z"
+    "fetched_at": "2026-12-02T12:15:47.266420Z"
   },
   "PFH": {
     "symbol": "PFH",
@@ -6495,13 +6495,13 @@
     "symbol": "CTSH",
     "name": "Cognizant Technology Solutions Corporation",
     "sector": "Technology",
-    "ebit": 3623000000,
+    "ebit": 3525000000,
     "total_assets": 20692000000,
     "total_current_assets": 8551000000,
     "total_current_liabilities": 3659000000,
     "intangible_assets": 1417000000,
     "goodwill": 7106000000,
-    "fetched_at": "2026-11-01T18:45:18.100475Z"
+    "fetched_at": "2026-12-02T12:15:47.899118Z"
   },
   "HPQ": {
     "symbol": "HPQ",
