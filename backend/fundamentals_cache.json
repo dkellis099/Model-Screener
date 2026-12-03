@@ -4137,7 +4137,7 @@
     "total_current_liabilities": 719540000,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-10-12T22:00:17.799540Z"
+    "fetched_at": "2026-12-03T16:18:39.534610Z"
   },
   "DEO": {
     "symbol": "DEO",
@@ -6309,7 +6309,7 @@
     "total_current_liabilities": 1909990000,
     "intangible_assets": 7346000,
     "goodwill": 365075000,
-    "fetched_at": "2026-11-02T22:37:10.763830Z"
+    "fetched_at": "2026-12-03T16:18:38.796546Z"
   },
   "TEAM": {
     "symbol": "TEAM",
@@ -6321,7 +6321,7 @@
     "total_current_liabilities": 3571128000,
     "intangible_assets": 432258000,
     "goodwill": 2302739000,
-    "fetched_at": "2026-11-02T22:37:09.515852Z"
+    "fetched_at": "2026-12-03T16:18:39.167989Z"
   },
   "MER-PK": {
     "symbol": "MER-PK",
@@ -6357,7 +6357,7 @@
     "total_current_liabilities": 1006300000,
     "intangible_assets": 35900000,
     "goodwill": 225200000,
-    "fetched_at": "2026-09-06T16:43:08.481233Z"
+    "fetched_at": "2026-12-03T16:18:40.277568Z"
   },
   "WAT": {
     "symbol": "WAT",
@@ -6705,7 +6705,7 @@
     "total_current_liabilities": 2056000000,
     "intangible_assets": 524000000,
     "goodwill": 2838000000,
-    "fetched_at": "2026-11-02T22:37:14.399371Z"
+    "fetched_at": "2026-12-03T16:18:39.906612Z"
   },
   "PHG": {
     "symbol": "PHG",
