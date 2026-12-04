@@ -6069,7 +6069,7 @@
     "total_current_liabilities": 5271000000,
     "intangible_assets": 0,
     "goodwill": 5618000000,
-    "fetched_at": "2026-11-03T20:25:46.283528Z"
+    "fetched_at": "2026-12-04T21:49:06.087012Z"
   },
   "TPR": {
     "symbol": "TPR",
@@ -6093,7 +6093,7 @@
     "total_current_liabilities": 724974000,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-11-04T20:40:20.861189Z"
+    "fetched_at": "2026-12-04T21:49:07.723754Z"
   },
   "SKHYV": {
     "symbol": "SKHYV",
@@ -6201,7 +6201,7 @@
     "total_current_liabilities": 23890000000,
     "intangible_assets": 10161000000,
     "goodwill": 37703000000,
-    "fetched_at": "2026-11-03T20:25:42.743276Z"
+    "fetched_at": "2026-12-04T21:49:03.780812Z"
   },
   "CPRT": {
     "symbol": "CPRT",
@@ -6532,12 +6532,12 @@
     "name": "Roivant Sciences Ltd.",
     "sector": "Healthcare",
     "ebit": -264578000,
-    "total_assets": 5728045000,
+    "total_assets": 5708687000,
     "total_current_assets": 5167384000,
     "total_current_liabilities": 281244000,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-11-04T20:40:23.472502Z"
+    "fetched_at": "2026-12-04T21:48:59.973820Z"
   },
   "AWK": {
     "symbol": "AWK",
@@ -6556,12 +6556,12 @@
     "name": "VeriSign, Inc.",
     "sector": "Technology",
     "ebit": 1140300000,
-    "total_assets": 1326900000,
+    "total_assets": 1325900000,
     "total_current_assets": 652500000,
     "total_current_liabilities": 1333100000,
-    "intangible_assets": 0,
+    "intangible_assets": 145200000,
     "goodwill": 52500000,
-    "fetched_at": "2026-11-03T20:25:43.933917Z"
+    "fetched_at": "2026-12-04T21:49:00.756397Z"
   },
   "DGX": {
     "symbol": "DGX",
@@ -6717,7 +6717,7 @@
     "total_current_liabilities": 7509000000,
     "intangible_assets": 2569000000,
     "goodwill": 9271000000,
-    "fetched_at": "2026-11-03T20:25:45.143325Z"
+    "fetched_at": "2026-12-04T21:49:01.547831Z"
   },
   "TW": {
     "symbol": "TW",
@@ -6729,7 +6729,7 @@
     "total_current_liabilities": 474622000,
     "intangible_assets": 1148015000,
     "goodwill": 3150112000,
-    "fetched_at": "2026-11-03T20:25:47.431648Z"
+    "fetched_at": "2026-12-04T21:49:04.497452Z"
   },
   "ULTA": {
     "symbol": "ULTA",
@@ -6741,7 +6741,7 @@
     "total_current_liabilities": 2224342000,
     "intangible_assets": 203288000,
     "goodwill": 226421000,
-    "fetched_at": "2026-11-03T20:25:48.615802Z"
+    "fetched_at": "2026-12-04T21:49:02.973353Z"
   },
   "PPG": {
     "symbol": "PPG",
@@ -6753,7 +6753,7 @@
     "total_current_liabilities": 4900000000,
     "intangible_assets": 1971000000,
     "goodwill": 6149000000,
-    "fetched_at": "2026-11-04T20:40:19.945260Z"
+    "fetched_at": "2026-12-04T21:49:05.255834Z"
   },
   "FOX": {
     "symbol": "FOX",
@@ -6765,7 +6765,7 @@
     "total_current_liabilities": 2667000000,
     "intangible_assets": 2870000000,
     "goodwill": 3647000000,
-    "fetched_at": "2026-11-04T20:40:22.515355Z"
+    "fetched_at": "2026-12-04T21:49:06.856931Z"
   },
   "CPAY": {
     "symbol": "CPAY",
@@ -6934,5 +6934,17 @@
     "intangible_assets": 20721200000,
     "goodwill": 27223185000,
     "fetched_at": "2026-11-25T22:57:00.072829Z"
+  },
+  "EXPD": {
+    "symbol": "EXPD",
+    "name": "Expeditors International of Washington, Inc.",
+    "sector": "Industrials",
+    "ebit": 1094063000,
+    "total_assets": 4893638000,
+    "total_current_assets": 3755622000,
+    "total_current_liabilities": 2072807000,
+    "intangible_assets": 0,
+    "goodwill": 7927000,
+    "fetched_at": "2026-12-04T21:49:08.519223Z"
   }
 }
