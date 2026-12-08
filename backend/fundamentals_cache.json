@@ -6183,13 +6183,13 @@
     "symbol": "TCOM",
     "name": "Trip.com Group Limited",
     "sector": "Consumer Cyclical",
-    "ebit": 38958844000,
+    "ebit": 37447000000,
     "total_assets": 267557270000,
     "total_current_assets": 121127084000,
     "total_current_liabilities": 78218777000,
     "intangible_assets": 13021287000,
     "goodwill": 62307652000,
-    "fetched_at": "2026-11-04T20:40:21.692174Z"
+    "fetched_at": "2026-12-08T03:21:36.824536Z"
   },
   "FISV": {
     "symbol": "FISV",
@@ -6381,7 +6381,7 @@
     "total_current_liabilities": 1118530000,
     "intangible_assets": 1077974000,
     "goodwill": 2423570000,
-    "fetched_at": "2026-11-06T20:16:06.650386Z"
+    "fetched_at": "2026-12-08T03:21:37.258488Z"
   },
   "INSM": {
     "symbol": "INSM",
