@@ -1,201 +1,201 @@
 symbol,name,sector,market_cap,earnings_yield,return_on_capital,return_1d,return_1m,return_1y,ey_rank,roc_rank,combined_rank
-HPQ,HP Inc.,Technology,26017120000,9.91,113.64,-0.26,10.12,24.09,32.0,14.0,46.0
-MO,"Altria Group, Inc.",Consumer Defensive,97321949940,8.91,128.85,-0.49,3.63,35.19,48.0,8.0,56.0
-CPAY,"Corpay, Inc.",Technology,21106327410,8.75,148.64,-0.3,0.65,51.77,52.0,7.0,59.0
-BTI,British American Tobacco p.l.c.,Consumer Defensive,91900143950,7.92,122.18,-0.32,-0.3,4.35,66.0,10.0,76.0
-COR,"Cencora, Inc.",Healthcare,58001694500,7.62,223.6,-1.02,4.01,6.46,73.0,5.0,78.0
-MU,"Micron Technology, Inc.",Technology,1079846320000,9.49,59.39,11.11,0.81,199.32,36.0,55.0,91.0
-ACN,Accenture plc,Technology,116224456611,10.0,54.14,-3.27,-4.19,-8.56,31.0,60.0,91.0
-DELL,Dell Technologies Inc.,Technology,75838243600,9.21,63.31,3.51,2.22,152.13,41.0,53.0,94.0
-ABEV,Ambev S.A.,Consumer Defensive,211277089037,11.3,47.2,-1.77,0.36,12.15,17.0,78.0,95.0
-FISV,"Fiserv, Inc.",Technology,36748707000,8.9,69.15,-1.43,-18.8,-21.53,49.0,46.0,95.0
-NVO,Novo Nordisk A/S,Healthcare,1439095359150,8.73,68.33,1.89,0.31,-11.25,53.0,48.0,101.0
-GSK,GSK plc,Healthcare,73719138723,9.16,50.58,-1.97,-0.33,5.98,42.0,70.0,112.0
-KDP,Keurig Dr Pepper Inc.,Consumer Defensive,38040381000,6.47,107.63,-1.19,-7.47,17.86,98.0,16.0,114.0
-EXPE,"Expedia Group, Inc.",Consumer Cyclical,35516591530,6.14,2079.81,3.12,0.17,-1.82,114.0,2.0,116.0
-BUD,Anheuser-Busch InBev SA/NV,Consumer Defensive,127055360000,8.06,62.16,-0.52,-7.71,29.78,63.0,54.0,117.0
-HLN,Haleon plc,Healthcare,33697040061,6.17,124.18,-2.26,6.24,1.38,113.0,9.0,122.0
-INTU,Intuit Inc.,Technology,87235320000,6.9,78.41,0.51,-15.9,-56.66,86.0,36.0,122.0
-ERIC,Telefonaktiebolaget LM Ericsson (publ),Technology,296602344050,13.25,34.69,-0.57,-1.13,9.51,9.0,114.0,123.0
-INFY,Infosys Limited,Technology,53981258520,8.65,48.67,-0.96,8.23,-24.32,55.0,74.0,129.0
-PAYX,"Paychex, Inc.",Industrials,36765716000,6.39,82.39,-0.34,0.57,2.63,103.0,33.0,136.0
-CMCSA,Comcast Corporation,Communication Services,103608990000,14.75,31.51,-0.51,10.85,8.77,6.0,131.0,137.0
-TCOM,Trip.com Group Limited,Consumer Cyclical,330743617712,11.86,32.85,1.44,-4.34,-39.94,14.5,123.0,137.5
-UL,Unilever PLC,Consumer Defensive,121565676960,6.58,69.0,-0.28,0.18,7.16,93.0,47.0,140.0
-AU,AngloGold Ashanti Plc,Basic Materials,43313712000,10.49,33.67,3.77,-15.57,6.46,23.5,119.0,142.5
-ADP,"Automatic Data Processing, Inc.",Technology,90095085000,6.43,71.23,0.06,6.56,24.43,100.0,44.0,144.0
-CTSH,Cognizant Technology Solutions Corporation,Technology,40504000000,8.77,41.42,-1.1,-0.02,-21.21,50.5,94.0,144.5
-JNJ,Johnson & Johnson,Healthcare,504080216000,6.3,73.08,-0.47,-5.5,32.22,106.5,42.0,148.5
-PM,Philip Morris International Inc.,Consumer Defensive,249582400000,5.7,107.15,-0.6,-2.93,26.42,132.0,17.0,149.0
-CL,Colgate-Palmolive Company,Consumer Defensive,63903474000,5.95,87.94,0.42,1.56,30.69,124.5,26.0,150.5
-NTAP,"NetApp, Inc.",Technology,21633290000,7.75,44.01,2.58,2.7,53.85,70.0,85.0,155.0
-GFI,Gold Fields Limited,Basic Materials,39074512578,10.49,31.42,4.48,-2.19,-2.5,23.5,132.0,155.5
-EQNR,Equinor ASA,Energy,61272590000,29.65,27.94,-0.1,-3.43,71.98,1.0,155.0,156.0
-EME,"EMCOR Group, Inc.",Industrials,27561751290,5.86,82.83,2.83,2.17,6.01,128.0,31.0,159.0
-BMY,Bristol-Myers Squibb Company,Healthcare,110091540000,7.63,43.55,0.43,0.34,20.67,72.0,88.0,160.0
-PDD,PDD Holdings Inc.,Consumer Cyclical,1108249399452,12.83,28.57,-0.03,10.71,-24.23,11.0,150.0,161.0
-PG,The Procter & Gamble Company,Consumer Defensive,355235399999,5.59,84.65,-0.3,4.88,27.61,137.0,28.0,165.0
-CI,Cigna Corporation,Healthcare,73196868040,9.25,31.94,0.22,-9.27,1.76,39.0,128.0,167.0
-FOX,Fox Corporation,Communication Services,19860160000,14.95,26.11,-0.02,5.3,4.02,5.0,163.0,168.0
-RMD,ResMed Inc.,Healthcare,28359522240,6.89,45.35,-0.48,1.03,-4.75,87.0,83.0,170.0
-OTIS,Otis Worldwide Corporation,Industrials,34388315743,5.07,222.11,0.3,-6.36,-14.35,165.0,6.0,171.0
-SNDK,Sandisk Corporation,Technology,256520880000,5.19,109.7,4.26,-15.69,231.51,158.0,15.0,173.0
-GILD,"Gilead Sciences, Inc.",Healthcare,152688560000,6.36,49.37,-0.09,1.33,41.57,104.0,71.0,175.0
-CCEP,Coca-Cola Europacific Partners PLC,Consumer Defensive,35200815120,6.2,52.99,-0.51,3.64,35.51,112.0,64.0,176.0
-DGX,Quest Diagnostics Incorporated,Healthcare,19261830000,6.3,48.25,-0.63,3.94,48.45,106.5,76.0,182.5
-NVS,Novartis AG,Healthcare,267329930000,6.05,52.94,0.19,-4.37,20.26,118.0,65.0,183.0
-MRK,"Merck & Co., Inc.",Healthcare,263360520000,7.49,37.2,-1.35,-4.6,43.44,77.0,107.0,184.0
-ITW,Illinois Tool Works Inc.,Industrials,71988160068,5.32,79.84,0.4,-0.36,15.14,150.0,35.0,185.0
-HCA,"HCA Healthcare, Inc.",Healthcare,110371773180,7.57,35.45,1.98,-5.71,-1.88,76.0,111.0,187.0
-GMAB,Genmab A/S,Healthcare,19142534180,5.54,64.48,0.99,2.56,79.18,138.5,50.0,188.5
-IQV,IQVIA Holdings Inc.,Healthcare,38747979000,4.34,8207.14,-2.02,-6.51,16.6,195.0,1.0,196.0
-TDG,TransDigm Group Incorporated,Industrials,62357759999,5.03,84.39,5.8,4.85,-5.14,167.0,29.0,196.0
-BHP,BHP Group Limited,Basic Materials,211524090000,11.18,23.85,1.4,-6.71,32.5,19.0,181.0,200.0
-BKNG,Booking Holdings Inc.,Consumer Cyclical,173788573000,4.8,94.1,2.71,-4.94,-24.95,179.0,22.0,201.0
-NEM,Newmont Corporation,Basic Materials,110434100000,10.66,23.73,2.89,-8.45,28.74,21.0,184.0,205.0
-LNG,"Cheniere Energy, Inc.",Energy,42707483000,13.85,20.99,-0.73,13.49,61.06,8.0,197.0,205.0
-SLB,Slb N.V.,Energy,54537980000,8.21,28.51,1.0,-3.53,27.09,58.0,151.0,209.0
-HON,Honeywell International Inc.,Industrials,65369700000,7.8,29.8,1.78,2.98,17.12,69.0,140.0,209.0
-CRM,"Salesforce, Inc.",Technology,201675500000,4.5,91.27,-4.7,-18.69,-32.66,191.0,23.0,214.0
-SN,"SharkNinja, Inc.",Consumer Cyclical,15776121685,5.97,41.44,-2.36,8.46,128.08,123.0,93.0,216.0
-QSR,Restaurant Brands International Inc.,Consumer Cyclical,22788820000,5.9,42.08,-0.06,2.32,10.64,126.0,91.0,217.0
-AMX,"América Móvil, S.A.B. de C.V.",Communication Services,1125101130660,11.28,20.47,2.83,-2.38,18.55,18.0,201.0,219.0
-SCCO,Southern Copper Corporation,Basic Materials,113839352000,6.12,37.43,2.39,-13.67,12.24,115.5,105.0,220.5
-CQP,"Cheniere Energy Partners, L.P.",Energy,25884320000,9.26,23.78,-0.15,2.69,10.06,38.0,183.0,221.0
-RYAAY,Ryanair Holdings plc,Industrials,26388967144,9.78,22.3,1.6,-8.21,-14.26,34.0,187.5,221.5
-MSI,"Motorola Solutions, Inc.",Technology,63707784000,4.25,90.23,-0.51,4.27,48.22,202.0,24.0,226.0
-VLTO,Veralto Corporation,Industrials,24775374000,4.99,55.78,-0.09,0.21,18.76,169.5,57.0,226.5
-AMGN,Amgen Inc.,Healthcare,176092780000,5.29,48.59,0.17,3.59,50.02,153.0,75.0,228.0
-PBR,Petróleo Brasileiro S.A. - Petrobras,Energy,76365743025,21.98,16.67,0.43,-10.52,34.15,2.0,227.0,229.0
-DEO,Diageo plc,Consumer Defensive,44691280000,8.5,24.45,-0.61,3.41,19.1,56.0,173.0,229.0
-HONA,Honeywell Aerospace Inc,Industrials,63360000000,5.0,53.74,3.9,4.02,,168.0,62.0,230.0
-MSFT,Microsoft Corporation,Technology,2771165580000,5.87,37.44,-3.98,-16.01,-6.75,127.0,104.0,231.0
-B,Barrick Mining Corporation,Basic Materials,74339850000,10.94,17.63,2.22,-12.89,-8.0,20.0,213.0,233.0
-SONY,Sony Group Corporation,Technology,19633006010116,7.82,25.93,0.39,-3.92,-5.63,68.0,165.0,233.0
-ZTS,Zoetis Inc.,Healthcare,55793998260,5.71,37.84,-0.71,1.29,-29.43,130.0,103.0,233.0
-TEL,TE Connectivity plc,Technology,63828280000,6.01,34.36,-0.38,-3.99,-10.24,120.0,115.0,235.0
-PPG,"PPG Industries, Inc.",Basic Materials,23186698000,7.9,25.18,0.29,-1.73,22.69,67.0,170.0,237.0
-CNQ,Canadian Natural Resources Limited,Energy,97126065489,12.29,17.06,0.87,-0.69,40.04,13.0,224.0,237.0
-AZO,"AutoZone, Inc.",Consumer Cyclical,48816062760,6.08,33.18,2.04,-5.25,-18.22,117.0,121.0,238.0
-AEM,Agnico Eagle Mines Limited,Basic Materials,85102873290,8.16,24.2,2.98,-7.74,12.46,60.0,178.0,238.0
-AZN,AstraZeneca PLC,Healthcare,272025000000,4.76,57.84,0.16,-0.49,4.16,183.5,56.0,239.5
-YUM,"Yum! Brands, Inc.",Consumer Cyclical,42207120000,4.83,53.65,0.36,5.13,18.67,177.5,63.0,240.5
-TT,Trane Technologies plc,Industrials,87025120000,4.31,71.16,1.12,-1.74,4.02,198.0,45.0,243.0
-VRSK,"Verisk Analytics, Inc.",Technology,31103247609,4.06,82.47,-1.11,3.96,-4.75,212.0,32.0,244.0
-FIX,"Comfort Systems USA, Inc.",Industrials,32990868210,4.01,84.76,1.93,4.19,17.22,217.0,27.0,244.0
-AME,"AMETEK, Inc.",Industrials,47314100120,3.82,97.61,0.55,-0.55,18.91,226.0,19.0,245.0
-WAB,Westinghouse Air Brake Technologies Corporation,Industrials,36393225000,4.42,63.42,-0.21,-1.67,38.17,193.0,52.0,245.0
-LOW,"Lowe's Companies, Inc.",Consumer Cyclical,149286540000,5.32,41.38,2.08,1.31,-3.95,150.0,95.0,245.0
-MRVL,"Marvell Technology, Inc.",Technology,67950120000,4.63,54.59,4.83,-0.47,67.26,187.0,58.0,245.0
-KMB,Kimberly-Clark Corporation,Consumer Defensive,33485391000,6.21,30.43,-1.17,-4.46,5.0,110.5,136.0,246.5
-TTE,TotalEnergies SE,Energy,143361453420,14.0,15.52,-0.5,-0.59,33.19,7.0,241.0,248.0
-HD,"The Home Depot, Inc.",Consumer Cyclical,375473160000,4.78,52.54,0.63,-0.79,0.2,182.0,67.0,249.0
-NTES,"NetEase, Inc.",Technology,614308586557,7.17,24.73,1.0,-18.32,-22.62,81.0,171.0,252.0
-GEHC,GE HealthCare Technologies Inc.,Healthcare,37443913032,7.47,24.33,-2.67,-4.17,-3.08,78.0,175.0,253.0
-TS,Tenaris S.A.,Energy,19986175425,12.69,15.4,3.6,2.69,49.6,12.0,242.0,254.0
-E,Eni S.p.A.,Energy,48836506101,17.45,14.04,-0.15,-4.04,44.05,4.0,251.0,255.0
-DVN,Devon Energy Corporation,Energy,23003640000,13.06,14.81,0.16,2.48,15.65,10.0,246.0,256.0
-DOV,Dover Corporation,Industrials,26793956640,5.14,39.95,0.61,-2.52,8.54,163.0,97.0,260.0
-HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,67791000000,3.37,555.05,-0.85,-0.34,37.86,257.0,3.0,260.0
-MPC,Marathon Petroleum Corporation,Energy,49602150000,10.5,15.66,1.06,-6.15,92.92,22.0,238.5,260.5
-LMT,Lockheed Martin Corporation,Industrials,111679403000,5.45,33.71,-0.19,5.72,33.61,143.0,118.0,261.0
-EMR,Emerson Electric Co.,Industrials,86863755000,3.93,74.23,,,,222.0,41.0,263.0
-TRI,Thomson Reuters Corporation,Industrials,60175678961,3.43,116.43,,,,252.5,11.0,263.5
-SAP,SAP SE,Technology,241059657366,4.47,49.33,,,,192.0,72.0,264.0
-CSCO,"Cisco Systems, Inc.",Technology,451314010000,3.69,82.93,,,,234.0,30.0,264.0
-PH,Parker-Hannifin Corporation,Industrials,123536556000,3.77,77.66,,,,228.0,37.0,265.0
-NOC,Northrop Grumman Corporation,Industrials,81825135000,6.02,28.88,,,,119.0,147.0,266.0
-MDLZ,"Mondelez International, Inc.",Consumer Defensive,69656020000,4.02,63.85,,,,215.0,51.0,266.0
-UI,Ubiquiti Inc.,Technology,32314155300,3.72,75.51,,,,231.5,38.0,269.5
-EBAY,eBay Inc.,Consumer Cyclical,39282100000,5.7,30.01,,,,132.0,138.0,270.0
-SHW,The Sherwin-Williams Company,Basic Materials,79840992000,4.11,54.55,,,,211.0,59.0,270.0
-GWW,"W.W. Grainger, Inc.",Industrials,48333495000,4.93,39.25,,,,173.5,98.0,271.5
-NFLX,"Netflix, Inc.",Communication Services,398434245120,3.34,114.03,,,,259.0,13.0,272.0
-IHG,InterContinental Hotels Group PLC,Consumer Cyclical,21941314000,4.22,51.39,,,,203.0,69.0,272.0
-SHEL,Shell plc,Energy,216427992000,11.86,13.2,,,,14.5,260.0,274.5
-ILMN,"Illumina, Inc.",Healthcare,20844400000,5.4,31.77,,,,145.0,130.0,275.0
-VIV,Telefônica Brasil S.A.,Communication Services,104699930955,8.13,17.49,,,,61.0,216.0,277.0
-GD,General Dynamics Corporation,Industrials,90588472800,5.53,29.98,,,,140.0,139.0,279.0
-MTD,Mettler-Toledo International Inc.,Healthcare,28734519401,3.6,74.67,,,,240.0,39.0,279.0
-BIIB,Biogen Inc.,Healthcare,25782535000,7.28,20.78,,,,80.0,199.0,279.0
-MPLX,MPLX Lp,Energy,54384030000,7.58,20.07,,,,75.0,204.0,279.0
-ADSK,"Autodesk, Inc.",Technology,53861310000,3.33,95.31,,,,260.0,20.0,280.0
-EOG,"EOG Resources, Inc.",Energy,57020430000,10.47,13.78,,,,25.0,255.5,280.5
-CPRT,"Copart, Inc.",Industrials,27653516800,7.1,20.94,,,,83.0,198.0,281.0
-ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,77662761120,4.04,51.54,,,,213.0,68.0,281.0
-ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,29028917120,4.98,35.28,,,,171.0,112.0,283.0
-TDY,Teledyne Technologies Incorporated,Technology,24471198000,4.31,43.76,,,,198.0,86.0,284.0
-KO,The Coca-Cola Company,Consumer Defensive,300822730000,5.23,31.8,,,,157.0,129.0,286.0
-CTAS,Cintas Corporation,Industrials,69379064300,3.64,65.13,,,,237.5,49.0,286.5
-NVDA,NVIDIA Corporation,Technology,4542222730000,3.12,94.16,,,,270.0,21.0,291.0
-UPS,"United Parcel Service, Inc.",Industrials,84212310000,7.65,17.18,,,,71.0,221.5,292.5
-DAL,"Delta Air Lines, Inc.",Industrials,44971200000,9.05,14.79,,,,46.0,247.0,293.0
-COP,ConocoPhillips,Energy,117203651620,10.35,12.63,,,,26.0,269.5,295.5
-UNH,UnitedHealth Group Incorporated,Healthcare,300400100000,5.28,29.35,,,,154.0,142.0,296.0
-RIO,Rio Tinto Group,Basic Materials,129968720000,9.51,13.1,,,,35.0,262.5,297.5
-NTR,Nutrien Ltd.,Basic Materials,30016596200,9.14,13.78,,,,43.0,255.5,298.5
-FTNT,"Fortinet, Inc.",Technology,60192780000,3.94,46.25,,,,220.0,81.0,301.0
-QCOM,QUALCOMM Incorporated,Technology,199478720000,4.79,33.07,,,,180.5,122.0,302.5
-SYY,Sysco Corporation,Consumer Defensive,39680552760,5.66,25.59,,,,135.0,169.0,304.0
-DHI,"D.R. Horton, Inc.",Consumer Cyclical,38917920000,9.1,13.15,,,,44.0,261.0,305.0
-ETN,Eaton Corporation plc,Industrials,123645582000,3.87,46.99,,,,225.0,80.0,305.0
-SU,Suncor Energy Inc.,Energy,74197710209,10.22,11.4,,,,29.0,278.0,307.0
-AAPL,Apple Inc.,Technology,5000746170450,3.16,74.29,,,,268.0,40.0,308.0
-T,AT&T Inc.,Communication Services,178077960000,10.13,11.36,,,,30.0,280.0,310.0
-SNY,Sanofi,Healthcare,100669102084,6.0,22.01,,,,121.0,190.0,311.0
-BKR,Baker Hughes Company,Energy,44993520000,6.4,18.4,,,,102.0,209.0,311.0
-TGT,Target Corporation,Consumer Defensive,47893927000,8.31,13.85,,,,57.0,254.0,311.0
-ABBV,AbbVie Inc.,Healthcare,405341260000,2.02,397.07,,,,307.0,4.0,311.0
-YPF,YPF Sociedad Anónima,Energy,14172984319,18.03,8.55,,,,3.0,312.0,315.0
-URI,"United Rentals, Inc.",Industrials,52120208000,5.95,21.97,,,,124.5,191.0,315.5
-WDC,Western Digital Corporation,Technology,185955000000,2.5,88.59,,,,292.0,25.0,317.0
-GOOGL,Alphabet Inc.,Communication Services,3792308000000,4.18,34.75,,,,206.0,113.0,319.0
-RACE,Ferrari N.V.,Consumer Cyclical,56087752785,3.66,43.71,,,,236.0,87.0,323.0
-ASML,ASML Holding N.V.,Technology,353751723171,3.3,53.87,,,,263.0,61.0,324.0
-GRMN,Garmin Ltd.,Technology,39553893170,5.38,24.23,,,,147.0,177.0,324.0
-TSM,Taiwan Semiconductor Manufacturing Company Limited,Technology,49375093288317,4.31,32.17,,,,198.0,127.0,325.0
-RTX,RTX Corporation,Industrials,246012760000,3.8,38.99,,,,227.0,100.0,327.0
-MMM,3M Company,Industrials,85541429839,5.33,24.12,,,,148.0,179.0,327.0
-ELV,Elevance Health Inc.,Healthcare,77751990000,7.99,13.09,,,,64.0,264.0,328.0
-APP,AppLovin Corporation,Technology,228277413420,1.81,104.28,,,,310.0,18.0,328.0
-IDXX,"IDEXX Laboratories, Inc.",Healthcare,54187346880,2.47,81.19,,,,294.5,34.0,328.5
-CMI,Cummins Inc.,Industrials,70391055000,5.67,21.47,,,,134.0,195.0,329.0
-FCX,Freeport-McMoRan Inc.,Basic Materials,72985230000,8.18,12.59,,,,59.0,271.0,330.0
-AVGO,Broadcom Inc.,Technology,1533170340000,1.66,115.26,,,,318.5,12.0,330.5
-JD,"JD.com, Inc.",Consumer Cyclical,285678827070,11.57,7.92,,,,16.0,315.0,331.0
-DIS,The Walt Disney Company,Communication Services,179241260000,6.28,17.1,,,,108.0,223.0,331.0
-VALE,Vale S.A.,Basic Materials,55622138250,9.37,10.22,,,,37.0,294.0,331.0
-OKE,"ONEOK, Inc.",Energy,45922800000,7.97,12.72,,,,65.0,267.0,332.0
-VG,"Venture Global, Inc.",Energy,16545320000,9.81,9.85,,,,33.0,299.0,332.0
-TJX,"The TJX Companies, Inc.",Consumer Cyclical,168536250000,4.15,32.72,,,,208.5,124.0,332.5
-JCI,Johnson Controls International plc,Basic Materials,90527850000,3.41,47.84,,,,256.0,77.0,333.0
-PEP,"PepsiCo, Inc.",Consumer Defensive,196596145200,4.79,27.96,,,,180.5,154.0,334.5
-REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,80737602000,6.57,15.1,,,,94.0,243.0,337.0
-META,"Meta Platforms, Inc.",Communication Services,1920912457606,4.36,29.04,,,,194.0,144.0,338.0
-PSX,Phillips 66,Energy,52391272320,8.71,11.15,,,,54.0,284.0,338.0
-LH,Labcorp Holdings Inc.,Healthcare,20873216000,4.96,25.69,,,,172.0,168.0,340.0
-UNP,Union Pacific Corporation,Industrials,137057100000,6.25,16.38,,,,109.0,232.0,341.0
-MDT,Medtronic Plc,Healthcare,106799575999,5.16,23.92,,,,161.0,180.0,341.0
-IBM,International Business Machines Corporation,Technology,276156583000,3.72,35.95,,,,231.5,110.0,341.5
-UMC,United Microelectronics Corporation,Technology,602394857839,9.0,10.19,,,,47.0,295.0,342.0
-EPD,Enterprise Products Partners L.P.,Energy,70147280000,7.03,13.22,,,,84.0,258.0,342.0
-ECL,Ecolab Inc.,Basic Materials,74371916000,3.35,44.65,,,,258.0,84.0,342.0
-FAST,Fastenal Company,Industrials,46053188000,3.59,38.3,,,,241.5,101.0,342.5
-NXPI,NXP Semiconductors N.V.,Technology,54851713180,4.67,27.48,,,,186.0,157.0,343.0
-MNST,Monster Beverage Corporation,Consumer Defensive,74831015160,3.42,42.69,,,,254.5,90.0,344.5
-WAT,Waters Corporation,Healthcare,22603303470,3.43,41.55,,,,252.5,92.0,344.5
-LHX,"L3Harris Technologies, Inc.",Industrials,57059552000,3.76,33.95,,,,229.0,117.0,346.0
-PHG,Koninklijke Philips N.V.,Healthcare,22180398119,5.51,19.94,,,,141.0,205.0,346.0
-STX,Seagate Technology Holdings plc,Technology,179615040000,2.19,72.69,,,,303.5,43.0,346.5
-ROST,"Ross Stores, Inc.",Consumer Cyclical,60318035670,4.72,26.82,,,,185.0,162.0,347.0
-LIN,Linde plc,Basic Materials,198803058330,4.19,29.08,,,,205.0,143.0,348.0
-CVE,Cenovus Energy Inc.,Energy,42019480464,9.24,9.11,,,,40.0,308.0,348.0
-TEVA,Teva Pharmaceutical Industries Limited,Healthcare,35735450000,4.32,28.48,,,,196.0,152.0,348.0
-BP,BP p.l.c.,Energy,90221489775,10.23,7.19,,,,28.0,321.0,349.0
-CNI,Canadian National Railway Company,Industrials,84514199966,6.77,13.21,,,,90.0,259.0,349.0
-AER,AerCap Holdings N.V.,Industrials,24752735959,9.09,9.43,,,,45.0,304.0,349.0
-XOM,Exxonmobil Holdings Corporation,Energy,518063700000,7.6,11.77,,,,74.0,275.0,349.0
-WDS,Woodside Energy Group Ltd,Energy,29549868800,10.28,6.86,,,,27.0,323.0,350.0
-APH,Amphenol Corporation,Technology,164627547999,3.58,36.4,,,,243.5,108.0,351.5
-RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,75587320000,5.44,18.42,,,,144.0,208.0,352.0
-VZ,Verizon Communications Inc.,Communication Services,172124980000,8.77,9.52,,,,50.5,303.0,353.5
+HPQ,HP Inc.,Technology,26017120000,9.91,113.64,-5.66,3.27,15.64,28.0,11.0,39.0
+MO,"Altria Group, Inc.",Consumer Defensive,97321949940,8.83,127.66,-1.58,1.28,32.9,39.0,6.0,45.0
+BTI,British American Tobacco p.l.c.,Consumer Defensive,91900143950,7.92,122.18,-2.62,-4.08,1.83,53.0,7.0,60.0
+COR,"Cencora, Inc.",Healthcare,58001694500,7.62,223.6,-0.26,2.87,6.35,60.0,4.0,64.0
+FISV,"Fiserv, Inc.",Technology,36748707000,8.9,69.15,-5.43,-22.96,-26.33,38.0,43.0,81.0
+DELL,Dell Technologies Inc.,Technology,75838243600,9.21,63.31,-6.86,-1.39,138.56,34.0,50.0,84.0
+MU,"Micron Technology, Inc.",Technology,1079846320000,9.49,59.39,-3.97,-2.12,181.19,31.0,54.0,85.0
+ACN,Accenture plc,Technology,116224456611,10.0,54.14,-1.5,-7.14,-10.94,27.0,59.0,86.0
+NVO,Novo Nordisk A/S,Healthcare,1439095359150,8.73,68.33,-2.26,-0.32,-12.49,41.0,45.0,86.0
+ABEV,Ambev S.A.,Consumer Defensive,211277089037,11.3,47.2,-3.97,-3.97,7.69,14.0,75.0,89.0
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,38040381000,6.47,107.63,-3.19,-11.97,13.87,81.0,13.0,94.0
+BUD,Anheuser-Busch InBev SA/NV,Consumer Defensive,127055360000,8.06,62.16,-2.08,-10.63,27.23,50.0,51.0,101.0
+GSK,GSK plc,Healthcare,73719138723,9.16,50.58,-1.71,-1.44,6.81,35.0,68.0,103.0
+INTU,Intuit Inc.,Technology,87235320000,6.9,78.41,-1.8,-17.96,-57.41,72.0,34.0,106.0
+HLN,Haleon plc,Healthcare,33697040061,5.96,119.98,-1.78,3.31,0.54,102.0,8.0,110.0
+INFY,Infosys Limited,Technology,53981258520,8.65,48.67,-2.91,3.42,-26.65,43.0,72.0,115.0
+PAYX,"Paychex, Inc.",Industrials,36765716000,6.39,82.39,-2.37,-3.03,-0.05,85.0,31.0,116.0
+UL,Unilever PLC,Consumer Defensive,121565676960,6.58,69.0,-2.29,-1.91,1.81,78.0,44.0,122.0
+ADP,"Automatic Data Processing, Inc.",Technology,90095085000,6.43,71.23,-1.71,3.58,22.52,83.0,41.0,124.0
+CMCSA,Comcast Corporation,Communication Services,103608990000,14.75,31.51,-3.28,6.18,4.66,5.0,119.0,124.0
+PM,Philip Morris International Inc.,Consumer Defensive,249582400000,5.7,107.15,-2.97,-6.35,20.97,110.0,14.0,124.0
+CL,Colgate-Palmolive Company,Consumer Defensive,63903474000,5.95,87.94,-1.3,0.09,27.54,103.5,23.0,126.5
+JNJ,Johnson & Johnson,Healthcare,504080216000,6.3,73.08,-3.52,-8.4,28.62,88.0,39.0,127.0
+AU,AngloGold Ashanti Plc,Basic Materials,43313712000,10.49,33.67,-7.88,-17.65,-3.8,20.0,111.0,131.0
+EME,"EMCOR Group, Inc.",Industrials,27561751290,5.86,82.83,-5.37,-2.19,1.2,106.0,28.0,134.0
+NTAP,"NetApp, Inc.",Technology,21633290000,7.88,44.72,-4.46,-1.84,47.27,55.0,79.0,134.0
+BMY,Bristol-Myers Squibb Company,Healthcare,110091540000,7.63,43.55,-2.17,-2.87,20.43,59.0,82.0,141.0
+EQNR,Equinor ASA,Energy,61272590000,29.58,27.87,-0.76,-3.12,71.5,1.0,141.0,142.0
+PG,The Procter & Gamble Company,Consumer Defensive,355235399999,5.59,84.65,-1.59,3.01,24.42,118.0,25.0,143.0
+PDD,PDD Holdings Inc.,Consumer Cyclical,1108249399452,12.83,28.57,-1.86,10.15,-25.34,10.0,134.0,144.0
+OTIS,Otis Worldwide Corporation,Industrials,34388315743,5.07,222.11,-2.77,-8.2,-17.65,142.0,5.0,147.0
+CI,Cigna Corporation,Healthcare,73196868040,9.25,31.94,-1.08,-12.48,0.98,32.0,117.0,149.0
+NVS,Novartis AG,Healthcare,267329930000,6.01,60.98,-2.84,-6.84,16.09,97.5,52.0,149.5
+SNDK,Sandisk Corporation,Technology,256520880000,5.19,109.7,-8.55,-20.53,211.45,138.0,12.0,150.0
+CCEP,Coca-Cola Europacific Partners PLC,Consumer Defensive,35200815120,6.2,52.99,-2.04,1.48,32.62,91.0,63.0,154.0
+GILD,"Gilead Sciences, Inc.",Healthcare,152688560000,6.36,49.37,-1.27,-0.87,41.92,86.0,69.0,155.0
+ITW,Illinois Tool Works Inc.,Industrials,71988160068,5.32,79.84,-3.41,-4.2,11.89,130.0,33.0,163.0
+MRK,"Merck & Co., Inc.",Healthcare,263360520000,7.49,37.2,-1.71,-5.79,43.96,64.0,101.0,165.0
+GMAB,Genmab A/S,Healthcare,19142534180,5.54,64.48,-1.61,4.14,82.06,119.5,47.0,166.5
+HCA,"HCA Healthcare, Inc.",Healthcare,110371773180,7.57,35.45,0.23,-5.41,-2.33,63.0,104.0,167.0
+TDG,TransDigm Group Incorporated,Industrials,62357759999,5.03,84.39,-1.27,2.95,-4.27,144.0,26.0,170.0
+IQV,IQVIA Holdings Inc.,Healthcare,38747979000,4.34,8207.14,-2.19,-7.33,16.94,169.0,1.0,170.0
+BKNG,Booking Holdings Inc.,Consumer Cyclical,173788573000,4.8,94.1,-2.47,-4.82,-27.07,154.0,19.0,173.0
+SLB,Slb N.V.,Energy,54537980000,8.21,28.51,-4.16,-6.65,21.62,46.0,135.0,181.0
+NEM,Newmont Corporation,Basic Materials,110434100000,10.66,23.73,-6.15,-10.36,14.28,18.0,163.0,181.0
+HON,Honeywell International Inc.,Industrials,65369700000,7.8,29.8,-3.68,-0.46,13.9,57.0,125.0,182.0
+BHP,BHP Group Limited,Basic Materials,211524090000,10.88,23.22,-4.48,-8.97,25.13,17.0,166.0,183.0
+LNG,"Cheniere Energy, Inc.",Energy,42707483000,13.85,20.99,-0.79,9.32,61.45,8.0,178.0,186.0
+CRM,"Salesforce, Inc.",Technology,201675500000,4.5,91.27,-3.06,-20.64,-35.09,166.0,21.0,187.0
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,20350395000,4.75,82.47,-0.33,-0.09,35.13,159.0,29.5,188.5
+SN,"SharkNinja, Inc.",Consumer Cyclical,15776121685,5.97,41.44,-0.84,8.98,124.11,101.0,88.0,189.0
+QSR,Restaurant Brands International Inc.,Consumer Cyclical,22788820000,5.9,42.08,-0.82,1.34,10.9,105.0,86.0,191.0
+MSI,"Motorola Solutions, Inc.",Technology,63707784000,4.31,91.4,-1.06,3.28,46.68,171.5,20.0,191.5
+SCCO,Southern Copper Corporation,Basic Materials,113839352000,6.12,37.43,-5.07,-15.33,7.03,93.5,100.0,193.5
+AMX,"América Móvil, S.A.B. de C.V.",Communication Services,1125101130660,11.28,20.47,-3.89,-5.12,14.9,15.0,180.0,195.0
+DEO,Diageo plc,Consumer Defensive,44691280000,8.5,24.45,-2.44,0.62,19.65,44.0,154.0,198.0
+SONY,Sony Group Corporation,Technology,19633006010116,7.82,25.93,-2.54,-5.13,-8.06,56.0,148.0,204.0
+TEL,TE Connectivity plc,Technology,63828280000,6.01,34.36,-5.26,-8.63,-15.76,97.5,107.0,204.5
+PPG,"PPG Industries, Inc.",Basic Materials,23186698000,7.9,25.18,-4.06,-5.05,18.82,54.0,151.0,205.0
+PBR,Petróleo Brasileiro S.A. - Petrobras,Energy,76365743025,21.98,16.67,-1.1,-11.16,31.82,2.0,203.0,205.0
+AMGN,Amgen Inc.,Healthcare,176092780000,5.29,48.59,-2.13,1.38,50.29,133.0,73.0,206.0
+HONA,Honeywell Aerospace Inc,Industrials,63360000000,5.0,53.74,-4.53,-1.71,,145.0,61.0,206.0
+AZO,"AutoZone, Inc.",Consumer Cyclical,48816062760,6.08,33.18,2.65,-1.72,-9.57,95.0,112.0,207.0
+ZTS,Zoetis Inc.,Healthcare,55793998260,5.71,37.84,-1.84,-0.75,-29.29,108.0,99.0,207.0
+AEM,Agnico Eagle Mines Limited,Basic Materials,85102873290,8.16,24.2,-6.9,-9.45,3.72,48.0,159.0,207.0
+B,Barrick Mining Corporation,Basic Materials,74339850000,10.94,17.63,-5.3,-12.14,-14.76,16.0,192.0,208.0
+FIX,"Comfort Systems USA, Inc.",Industrials,32990868210,4.01,84.76,-7.01,-2.47,9.66,184.0,24.0,208.0
+VRSK,"Verisk Analytics, Inc.",Technology,31103247609,4.06,82.47,1.31,3.56,-2.19,180.0,29.5,209.5
+AME,"AMETEK, Inc.",Industrials,47314100120,3.82,97.61,-5.28,-5.83,14.52,194.0,16.0,210.0
+CNQ,Canadian Natural Resources Limited,Energy,97126065489,12.29,17.06,-2.24,-3.32,38.27,11.0,200.0,211.0
+AZN,AstraZeneca PLC,Healthcare,272025000000,4.76,57.84,-2.41,-1.52,2.69,158.0,55.0,213.0
+EXPD,"Expeditors International of Washington, Inc.",Industrials,20237048100,5.61,38.89,-1.62,6.03,35.8,117.0,96.0,213.0
+TT,Trane Technologies plc,Industrials,87025120000,4.31,71.16,-4.44,-6.15,-1.02,171.5,42.0,213.5
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,42207120000,4.83,53.65,-0.7,4.84,17.42,152.5,62.0,214.5
+WAB,Westinghouse Air Brake Technologies Corporation,Industrials,36393225000,4.42,63.42,-3.88,-7.14,34.44,168.0,49.0,217.0
+MRVL,"Marvell Technology, Inc.",Technology,67950120000,4.63,54.59,-5.66,-5.97,63.3,162.0,57.0,219.0
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,149286540000,5.32,41.38,-2.9,-1.52,-5.91,130.0,89.0,219.0
+NTES,"NetEase, Inc.",Technology,614308586557,7.17,24.73,0.99,-16.46,-21.8,68.0,152.0,220.0
+GEHC,GE HealthCare Technologies Inc.,Healthcare,37443913032,7.47,24.33,-3.34,-6.95,-6.25,65.0,156.0,221.0
+TTE,TotalEnergies SE,Energy,143361453420,14.0,15.52,-1.9,-2.34,30.94,7.0,214.0,221.0
+HD,"The Home Depot, Inc.",Consumer Cyclical,375473160000,4.78,52.54,-1.56,-1.67,-0.03,157.0,65.0,222.0
+EMR,Emerson Electric Co.,Industrials,86863755000,3.93,74.23,-5.34,-8.77,13.01,189.0,38.0,227.0
+NOC,Northrop Grumman Corporation,Industrials,81825135000,6.02,28.88,0.32,4.62,4.24,96.0,131.0,227.0
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,67791000000,3.37,555.05,-1.7,-3.72,35.8,226.0,2.0,228.0
+E,Eni S.p.A.,Energy,48836506101,17.45,14.04,-1.25,-3.88,41.46,4.0,224.0,228.0
+DVN,Devon Energy Corporation,Energy,23003640000,13.06,14.81,-0.85,-0.76,15.19,9.0,219.0,228.0
+MPC,Marathon Petroleum Corporation,Energy,49602150000,10.5,16.14,-2.1,-8.04,87.82,19.0,210.0,229.0
+CSCO,"Cisco Systems, Inc.",Technology,451314010000,3.69,82.93,-3.72,18.27,45.99,203.0,27.0,230.0
+TRI,Thomson Reuters Corporation,Industrials,60175678961,3.43,116.43,-4.69,-1.86,-18.62,221.5,9.0,230.5
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,69656020000,4.02,63.85,-1.74,-1.8,20.75,182.5,48.0,230.5
+PH,Parker-Hannifin Corporation,Industrials,123536556000,3.77,77.66,-4.32,-4.24,7.1,196.5,35.0,231.5
+AVGO,Broadcom Inc.,Technology,1533170340000,3.54,95.53,1.99,-2.81,-20.58,215.5,17.0,232.5
+LMT,Lockheed Martin Corporation,Industrials,111679403000,5.45,33.71,-0.56,2.53,32.44,123.0,110.0,233.0
+EBAY,eBay Inc.,Consumer Cyclical,39282100000,5.7,30.01,-4.84,-17.89,20.9,110.0,123.0,233.0
+DOV,Dover Corporation,Industrials,26793956640,5.14,39.95,-5.77,-7.72,2.92,141.0,92.0,233.0
+UI,Ubiquiti Inc.,Technology,32314155300,3.72,75.51,-3.47,5.6,24.07,200.5,36.0,236.5
+SAP,SAP SE,Technology,241059657366,4.47,49.33,-3.96,-14.74,-18.37,167.0,70.0,237.0
+SHW,The Sherwin-Williams Company,Basic Materials,79840992000,4.11,54.55,-4.02,-2.99,7.34,179.0,58.0,237.0
+NFLX,"Netflix, Inc.",Communication Services,398434245120,3.34,114.03,0.0,-5.17,-37.97,228.0,10.0,238.0
+IHG,InterContinental Hotels Group PLC,Consumer Cyclical,21941314000,4.22,51.39,-1.51,-0.55,36.63,173.0,67.0,240.0
+GWW,"W.W. Grainger, Inc.",Industrials,48333495000,4.93,39.25,,,,148.0,94.0,242.0
+VIV,Telefônica Brasil S.A.,Communication Services,104699930955,8.13,17.49,,,,49.0,194.0,243.0
+MPLX,MPLX Lp,Energy,54384030000,7.58,20.07,,,,62.0,182.0,244.0
+SHEL,Shell plc,Energy,216427992000,11.86,13.2,,,,12.0,232.0,244.0
+GD,General Dynamics Corporation,Industrials,90588472800,5.53,29.98,,,,121.0,124.0,245.0
+MTD,Mettler-Toledo International Inc.,Healthcare,28734519401,3.6,74.67,,,,209.0,37.0,246.0
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,77662761120,4.04,51.54,,,,181.0,66.0,247.0
+ADSK,"Autodesk, Inc.",Technology,53861310000,3.33,95.31,,,,229.0,18.0,247.0
+EOG,"EOG Resources, Inc.",Energy,57020430000,10.47,13.78,,,,21.0,228.0,249.0
+KMB,Kimberly-Clark Corporation,Consumer Defensive,33485391000,5.7,27.9,,,,110.0,140.0,250.0
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,29028917120,4.98,35.28,,,,147.0,105.0,252.0
+CTAS,Cintas Corporation,Industrials,69379064300,3.64,65.13,,,,207.5,46.0,253.5
+DIS,The Walt Disney Company,Communication Services,179241260000,7.33,18.51,,,,67.0,187.0,254.0
+KO,The Coca-Cola Company,Consumer Defensive,300822730000,5.23,31.8,,,,137.0,118.0,255.0
+UPS,"United Parcel Service, Inc.",Industrials,84212310000,7.65,17.18,,,,58.0,197.5,255.5
+DAL,"Delta Air Lines, Inc.",Industrials,44971200000,9.05,14.79,,,,37.0,220.0,257.0
+EC,Ecopetrol S.A.,Energy,77733931486628,14.47,11.05,,,,6.0,254.0,260.0
+UNH,UnitedHealth Group Incorporated,Healthcare,300400100000,5.28,29.35,,,,134.0,127.0,261.0
+COP,ConocoPhillips,Energy,117203651620,10.35,12.63,,,,22.0,241.0,263.0
+RIO,Rio Tinto Group,Basic Materials,129968720000,9.51,13.1,,,,30.0,234.5,264.5
+SYY,Sysco Corporation,Consumer Defensive,39680552760,5.66,25.59,,,,115.0,150.0,265.0
+QCOM,QUALCOMM Incorporated,Technology,199478720000,4.79,33.07,,,,155.5,113.0,268.5
+SNY,Sanofi,Healthcare,100669102084,6.0,22.01,,,,99.0,170.0,269.0
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,38917920000,9.1,13.15,,,,36.0,233.0,269.0
+ETN,Eaton Corporation plc,Industrials,123645582000,3.87,46.99,,,,192.0,77.0,269.0
+ROK,"Rockwell Automation, Inc.",Industrials,48800493000,3.5,60.49,,,,218.0,53.0,271.0
+TGT,Target Corporation,Consumer Defensive,47893927000,8.31,13.85,,,,45.0,227.0,272.0
+SU,Suncor Energy Inc.,Energy,74197710209,10.22,11.4,,,,25.0,247.0,272.0
+BKR,Baker Hughes Company,Energy,44993520000,6.4,18.4,,,,84.0,189.0,273.0
+ABBV,AbbVie Inc.,Healthcare,405341260000,2.02,397.07,,,,271.0,3.0,274.0
+URI,"United Rentals, Inc.",Industrials,52120208000,5.95,21.97,,,,103.5,171.0,274.5
+T,AT&T Inc.,Communication Services,178077960000,10.13,11.36,,,,26.0,249.0,275.0
+ABNB,"Airbnb, Inc.",Consumer Cyclical,83196360000,3.98,40.27,,,,185.0,91.0,276.0
+YPF,YPF Sociedad Anónima,Energy,14172984319,18.03,8.55,,,,3.0,276.0,279.0
+WDC,Western Digital Corporation,Technology,185955000000,2.5,88.59,,,,258.0,22.0,280.0
+BIIB,Biogen Inc.,Healthcare,25782535000,6.14,17.5,,,,92.0,193.0,285.0
+GRMN,Garmin Ltd.,Technology,39553893170,5.38,24.23,,,,127.0,158.0,285.0
+AMAT,"Applied Materials, Inc.",Technology,307358870000,3.85,39.89,,,,193.0,93.0,286.0
+RACE,Ferrari N.V.,Consumer Cyclical,56087752785,3.66,43.71,,,,205.5,81.0,286.5
+ELV,Elevance Health Inc.,Healthcare,77751990000,7.99,13.09,,,,51.0,236.0,287.0
+CMI,Cummins Inc.,Industrials,70391055000,5.67,21.47,,,,113.0,175.0,288.0
+MMM,3M Company,Industrials,85541429839,5.33,24.12,,,,128.0,160.0,288.0
+APP,AppLovin Corporation,Technology,228277413420,1.81,104.28,,,,273.0,15.0,288.0
+FTNT,"Fortinet, Inc.",Technology,60192780000,3.66,43.0,,,,205.5,83.0,288.5
+VALE,Vale S.A.,Basic Materials,55622138250,9.8,10.69,,,,29.0,260.0,289.0
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,23078313000,5.43,23.48,,,,125.0,164.0,289.0
+FCX,Freeport-McMoRan Inc.,Basic Materials,72985230000,8.18,12.59,,,,47.0,242.0,289.0
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,168536250000,4.15,32.72,,,,175.5,114.0,289.5
+HPE,Hewlett Packard Enterprise Company,Technology,73545150000,5.67,21.1,,,,113.0,177.0,290.0
+ASML,ASML Holding N.V.,Technology,353751723171,3.3,53.87,,,,230.0,60.0,290.0
+RTX,RTX Corporation,Industrials,246012760000,3.8,38.99,,,,195.0,95.0,290.0
+OKE,"ONEOK, Inc.",Energy,45922800000,7.97,12.72,,,,52.0,239.0,291.0
+JD,"JD.com, Inc.",Consumer Cyclical,285678827070,11.57,7.92,,,,13.0,278.0,291.0
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,54187346880,2.47,81.19,,,,260.5,32.0,292.5
+PEP,"PepsiCo, Inc.",Consumer Defensive,196596145200,4.79,27.96,,,,155.5,138.0,293.5
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,80737602000,6.57,15.1,,,,79.0,216.0,295.0
+PSX,Phillips 66,Energy,52391272320,8.71,11.15,,,,42.0,253.0,295.0
+UNP,Union Pacific Corporation,Industrials,137057100000,6.25,16.38,,,,89.0,207.0,296.0
+JCI,Johnson Controls International plc,Basic Materials,90527850000,3.41,47.84,,,,225.0,74.0,299.0
+MDT,Medtronic Plc,Healthcare,106799575999,5.16,23.92,,,,139.0,161.0,300.0
+EPD,Enterprise Products Partners L.P.,Energy,70147280000,7.03,13.22,,,,70.0,230.0,300.0
+ADI,"Analog Devices, Inc.",Technology,202930688760,2.87,55.46,,,,245.0,56.0,301.0
+LIN,Linde plc,Basic Materials,198803058330,4.19,29.08,,,,174.0,128.0,302.0
+NXPI,NXP Semiconductors N.V.,Technology,54851713180,4.68,27.55,,,,161.0,142.0,303.0
+IBM,International Business Machines Corporation,Technology,276156583000,3.72,35.95,,,,200.5,103.0,303.5
+PHG,Koninklijke Philips N.V.,Healthcare,22180398119,5.51,19.94,,,,122.0,183.0,305.0
+ROST,"Ross Stores, Inc.",Consumer Cyclical,60318035670,4.72,26.82,,,,160.0,145.0,305.0
+CNI,Canadian National Railway Company,Industrials,84514199966,6.77,13.21,,,,75.0,231.0,306.0
+XOM,Exxonmobil Holdings Corporation,Energy,518063700000,7.6,11.77,,,,61.0,245.0,306.0
+TEVA,Teva Pharmaceutical Industries Limited,Healthcare,35735450000,4.32,28.48,,,,170.0,136.0,306.0
+LHX,"L3Harris Technologies, Inc.",Industrials,57059552000,3.76,33.95,,,,198.0,109.0,307.0
+CVE,Cenovus Energy Inc.,Energy,42019480464,9.24,9.11,,,,33.0,274.0,307.0
+ECL,Ecolab Inc.,Basic Materials,74371916000,3.35,44.65,,,,227.0,80.0,307.0
+FAST,Fastenal Company,Industrials,46053188000,3.59,38.3,,,,210.5,97.0,307.5
+TRGP,Targa Resources Corp.,Energy,39870450000,5.83,16.77,,,,107.0,201.0,308.0
+WDS,Woodside Energy Group Ltd,Energy,29549868800,10.28,6.86,,,,23.0,285.0,308.0
+BP,BP p.l.c.,Energy,90221489775,10.23,7.19,,,,24.0,284.0,308.0
+WAT,Waters Corporation,Healthcare,22603303470,3.43,41.55,,,,221.5,87.0,308.5
+MNST,Monster Beverage Corporation,Consumer Defensive,74831015160,3.42,42.69,,,,223.5,85.0,308.5
+VZ,Verizon Communications Inc.,Communication Services,172124980000,8.77,9.52,,,,40.0,269.0,309.0
+STX,Seagate Technology Holdings plc,Technology,179615040000,2.17,72.14,,,,269.0,40.0,309.0
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,24200022000,5.62,17.47,,,,116.0,195.0,311.0
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,75587320000,5.44,18.42,,,,124.0,188.0,312.0
+APH,Amphenol Corporation,Technology,164627547999,3.58,36.4,,,,212.5,102.0,314.5
+MCD,McDonald's Corporation,Consumer Cyclical,218036442000,4.59,24.59,,,,163.0,153.0,316.0
+IMO,Imperial Oil Limited,Energy,59664298603,6.78,12.0,,,,74.0,243.0,317.0
+LLY,Eli Lilly and Company,Healthcare,965064789360,2.97,45.81,,,,240.0,78.0,318.0
+PFE,Pfizer Inc.,Healthcare,141500699100,4.9,22.07,,,,149.0,169.0,318.0
+VRT,Vertiv Holdings Co,Industrials,61841190443,2.89,47.15,,,,242.5,76.0,318.5
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,32910908800,4.15,27.31,,,,175.5,144.0,319.5
+BABA,Alibaba Group Holding Limited,Consumer Cyclical,2008501372349,6.64,11.95,,,,76.0,244.0,320.0
+CRH,CRH plc,Basic Materials,84015360000,5.67,16.31,,,,113.0,208.0,321.0
+CCL,Carnival Corporation & plc,Consumer Cyclical,34020160000,6.86,11.19,,,,73.0,252.0,325.0
+CARR,Carrier Global Corporation,Industrials,45040816000,4.02,27.35,,,,182.5,143.0,325.5
+VIK,Viking Holdings Ltd,Consumer Cyclical,31670192180,4.55,23.8,,,,164.0,162.0,326.0
+UAL,"United Airlines Holdings, Inc.",Industrials,36565140000,7.46,10.66,,,,66.0,261.0,327.0
+SYK,Stryker Corporation,Healthcare,134331834000,3.49,33.96,,,,219.5,108.0,327.5
+NUE,Nucor Corporation,Basic Materials,37629477000,6.44,11.45,,,,82.0,246.0,328.0
+BDX,"Becton, Dickinson and Company",Healthcare,49848994000,3.59,31.08,,,,210.5,121.0,331.5
+SKHY,SK hynix Inc.,Technology,1671004477072050,3.06,38.16,,,,237.0,98.0,335.0
