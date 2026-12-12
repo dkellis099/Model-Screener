@@ -1827,13 +1827,13 @@
     "symbol": "CDNS",
     "name": "Cadence Design Systems, Inc.",
     "sector": "Technology",
-    "ebit": 1638584000,
+    "ebit": 1537000000,
     "total_assets": 10153148000,
     "total_current_assets": 4669673000,
     "total_current_liabilities": 1635291000,
     "intangible_assets": 718223000,
     "goodwill": 2749143000,
-    "fetched_at": "2026-11-10T20:45:01.106211Z"
+    "fetched_at": "2026-12-12T06:56:00.169033Z"
   },
   "IBN": {
     "symbol": "IBN",
@@ -1929,7 +1929,7 @@
     "total_current_liabilities": 440866000000,
     "intangible_assets": 3659000000,
     "goodwill": 10959000000,
-    "fetched_at": "2026-11-10T20:45:00.204558Z"
+    "fetched_at": "2026-12-12T06:56:04.901966Z"
   },
   "SMFG": {
     "symbol": "SMFG",
@@ -2061,7 +2061,7 @@
     "total_current_liabilities": 539378000000,
     "intangible_assets": 4904000000,
     "goodwill": 12635000000,
-    "fetched_at": "2026-11-10T20:44:52.053076Z"
+    "fetched_at": "2026-12-12T06:56:01.058067Z"
   },
   "PWR": {
     "symbol": "PWR",
@@ -2109,7 +2109,7 @@
     "total_current_liabilities": 585762889000,
     "intangible_assets": 15746094000,
     "goodwill": 8340812000,
-    "fetched_at": "2026-11-10T20:45:21.933296Z"
+    "fetched_at": "2026-12-12T06:56:07.821168Z"
   },
   "WM": {
     "symbol": "WM",
@@ -2133,7 +2133,7 @@
     "total_current_liabilities": 28633000000,
     "intangible_assets": 33000000,
     "goodwill": 163000000,
-    "fetched_at": "2026-11-10T20:45:30.490071Z"
+    "fetched_at": "2026-12-12T06:56:08.657266Z"
   },
   "NET": {
     "symbol": "NET",
@@ -2157,7 +2157,7 @@
     "total_current_liabilities": 819079000000,
     "intangible_assets": 1509357000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:44:49.339105Z"
+    "fetched_at": "2026-12-12T06:55:59.231527Z"
   },
   "CMI": {
     "symbol": "CMI",
@@ -2193,7 +2193,7 @@
     "total_current_liabilities": 19957000000,
     "intangible_assets": 11200000000,
     "goodwill": 28344000000,
-    "fetched_at": "2026-11-10T20:44:58.389382Z"
+    "fetched_at": "2026-12-12T06:56:03.539432Z"
   },
   "BCS": {
     "symbol": "BCS",
@@ -2229,7 +2229,7 @@
     "total_current_liabilities": 7944000000,
     "intangible_assets": 0,
     "goodwill": 420000000,
-    "fetched_at": "2026-11-10T20:44:52.954358Z"
+    "fetched_at": "2026-12-12T06:56:04.041620Z"
   },
   "HCA": {
     "symbol": "HCA",
@@ -2307,25 +2307,25 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan Inc.",
     "sector": "Basic Materials",
-    "ebit": 6513000000,
+    "ebit": 6741000000,
     "total_assets": 58167000000,
     "total_current_assets": 13790000000,
     "total_current_liabilities": 6019000000,
     "intangible_assets": 432000000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:45:11.972506Z"
+    "fetched_at": "2026-12-12T06:56:09.145955Z"
   },
   "JCI": {
     "symbol": "JCI",
     "name": "Johnson Controls International plc",
     "sector": "Basic Materials",
     "ebit": 3426000000,
-    "total_assets": 40202000000,
-    "total_current_assets": 9933000000,
+    "total_assets": 40147000000,
+    "total_current_assets": 11678000000,
     "total_current_liabilities": 12919000000,
     "intangible_assets": 3482000000,
     "goodwill": 16640000000,
-    "fetched_at": "2026-11-10T20:45:14.675555Z"
+    "fetched_at": "2026-12-12T06:56:02.683754Z"
   },
   "MRSH": {
     "symbol": "MRSH",
@@ -2361,7 +2361,7 @@
     "total_current_liabilities": 892207000,
     "intangible_assets": 8781973000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:45:02.973048Z"
+    "fetched_at": "2026-12-12T06:56:03.127448Z"
   },
   "ABNB": {
     "symbol": "ABNB",
@@ -2397,7 +2397,7 @@
     "total_current_liabilities": 2981000000,
     "intangible_assets": 1866000000,
     "goodwill": 6368000000,
-    "fetched_at": "2026-11-10T20:45:08.431528Z"
+    "fetched_at": "2026-12-12T06:56:00.625807Z"
   },
   "CMCSA": {
     "symbol": "CMCSA",
@@ -2445,7 +2445,7 @@
     "total_current_liabilities": 15620000000,
     "intangible_assets": 4021000000,
     "goodwill": 5837000000,
-    "fetched_at": "2026-11-10T20:45:18.400189Z"
+    "fetched_at": "2026-12-12T06:55:59.709335Z"
   },
   "NTES": {
     "symbol": "NTES",
@@ -2481,7 +2481,7 @@
     "total_current_liabilities": 6147000000,
     "intangible_assets": 2260000000,
     "goodwill": 5519000000,
-    "fetched_at": "2026-11-10T20:45:29.593914Z"
+    "fetched_at": "2026-12-12T06:56:06.964488Z"
   },
   "ACN": {
     "symbol": "ACN",
@@ -2499,13 +2499,13 @@
     "symbol": "NGG",
     "name": "National Grid plc",
     "sector": "Utilities",
-    "ebit": 5568104000,
+    "ebit": 5479000000,
     "total_assets": 108286342000,
     "total_current_assets": 7485369000,
     "total_current_liabilities": 9797483000,
     "intangible_assets": 3879191000,
     "goodwill": 9417465000,
-    "fetched_at": "2026-11-10T20:45:17.486914Z"
+    "fetched_at": "2026-12-12T06:56:02.109389Z"
   },
   "MMM": {
     "symbol": "MMM",
@@ -2529,19 +2529,19 @@
     "total_current_liabilities": 6920300000,
     "intangible_assets": 3966100000,
     "goodwill": 8036600000,
-    "fetched_at": "2026-11-10T20:45:13.792224Z"
+    "fetched_at": "2026-12-12T06:55:58.763795Z"
   },
   "EPD": {
     "symbol": "EPD",
     "name": "Enterprise Products Partners L.P.",
     "sector": "Energy",
-    "ebit": 7300000000,
+    "ebit": 7307000000,
     "total_assets": 77902000000,
     "total_current_assets": 13360000000,
     "total_current_liabilities": 12832000000,
     "intangible_assets": 4159000000,
     "goodwill": 5712000000,
-    "fetched_at": "2026-11-10T20:45:25.613254Z"
+    "fetched_at": "2026-12-12T06:56:06.160084Z"
   },
   "CP": {
     "symbol": "CP",
@@ -2553,7 +2553,7 @@
     "total_current_liabilities": 5991000000,
     "intangible_assets": 21347000000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:45:22.840460Z"
+    "fetched_at": "2026-12-12T06:56:04.461153Z"
   },
   "CI": {
     "symbol": "CI",
@@ -2613,7 +2613,7 @@
     "total_current_liabilities": 5126000000,
     "intangible_assets": 591000000,
     "goodwill": 5098000000,
-    "fetched_at": "2026-11-10T20:45:21.020692Z"
+    "fetched_at": "2026-12-12T06:56:05.319154Z"
   },
   "PSX": {
     "symbol": "PSX",
@@ -2637,7 +2637,7 @@
     "total_current_liabilities": 10163000000,
     "intangible_assets": 4642000000,
     "goodwill": 13981000000,
-    "fetched_at": "2026-11-10T20:45:03.883715Z"
+    "fetched_at": "2026-12-12T06:56:09.549431Z"
   },
   "MDLZ": {
     "symbol": "MDLZ",
@@ -2649,7 +2649,7 @@
     "total_current_liabilities": 21864000000,
     "intangible_assets": 19628000000,
     "goodwill": 24336000000,
-    "fetched_at": "2026-11-10T20:45:16.545186Z"
+    "fetched_at": "2026-12-12T06:56:01.547355Z"
   },
   "EMR": {
     "symbol": "EMR",
@@ -2799,13 +2799,13 @@
     "symbol": "EOG",
     "name": "EOG Resources, Inc.",
     "sector": "Energy",
-    "ebit": 6493000000,
+    "ebit": 6597000000,
     "total_assets": 51799000000,
     "total_current_assets": 7656000000,
     "total_current_liabilities": 4691000000,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:45:26.488491Z"
+    "fetched_at": "2026-12-12T06:56:09.965840Z"
   },
   "CTAS": {
     "symbol": "CTAS",
@@ -2841,7 +2841,7 @@
     "total_current_liabilities": 92023000000,
     "intangible_assets": 3854000000,
     "goodwill": 4066000000,
-    "fetched_at": "2026-11-10T20:45:19.314808Z"
+    "fetched_at": "2026-12-12T06:56:05.750140Z"
   },
   "ORLY": {
     "symbol": "ORLY",
@@ -2913,7 +2913,7 @@
     "total_current_liabilities": 10210000000,
     "intangible_assets": 0,
     "goodwill": 3455000000,
-    "fetched_at": "2026-11-10T20:45:27.782491Z"
+    "fetched_at": "2026-12-12T06:56:08.237698Z"
   },
   "SPG": {
     "symbol": "SPG",
@@ -2949,7 +2949,7 @@
     "total_current_liabilities": 34269000000,
     "intangible_assets": 2386000000,
     "goodwill": 3190000000,
-    "fetched_at": "2026-11-10T20:45:23.775891Z"
+    "fetched_at": "2026-12-12T06:56:07.398062Z"
   },
   "HON": {
     "symbol": "HON",
@@ -2973,7 +2973,7 @@
     "total_current_liabilities": 9950884000,
     "intangible_assets": 80934000,
     "goodwill": 13005393000,
-    "fetched_at": "2026-11-10T20:45:40.005612Z"
+    "fetched_at": "2026-12-12T06:56:12.436706Z"
   },
   "MSI": {
     "symbol": "MSI",
@@ -2997,7 +2997,7 @@
     "total_current_liabilities": 93342000000,
     "intangible_assets": 2453000000,
     "goodwill": 1900000000,
-    "fetched_at": "2026-11-10T20:45:31.474037Z"
+    "fetched_at": "2026-12-12T06:56:10.782616Z"
   },
   "HONAV": {
     "symbol": "HONAV",
@@ -3088,12 +3088,12 @@
     "name": "TransDigm Group Incorporated",
     "sector": "Industrials",
     "ebit": 4772000000,
-    "total_assets": 7046000000,
-    "total_current_assets": 7046000000,
-    "total_current_liabilities": 1391000000,
-    "intangible_assets": 0,
-    "goodwill": 0,
-    "fetched_at": "2026-11-10T20:45:37.982830Z"
+    "total_assets": 28014000000,
+    "total_current_assets": 7652000000,
+    "total_current_liabilities": 2638000000,
+    "intangible_assets": 5152000000,
+    "goodwill": 12946000000,
+    "fetched_at": "2026-12-12T06:56:11.609524Z"
   },
   "REGN": {
     "symbol": "REGN",
@@ -3237,7 +3237,7 @@
     "total_current_liabilities": 32519000000,
     "intangible_assets": 10684000000,
     "goodwill": 22593000000,
-    "fetched_at": "2026-11-10T20:45:34.180888Z"
+    "fetched_at": "2026-12-12T06:56:11.193821Z"
   },
   "PCAR": {
     "symbol": "PCAR",
@@ -3297,7 +3297,7 @@
     "total_current_liabilities": 133042000,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:03.911355Z"
+    "fetched_at": "2026-12-12T06:56:15.457487Z"
   },
   "TFC": {
     "symbol": "TFC",
@@ -3579,13 +3579,13 @@
     "symbol": "UMC",
     "name": "United Microelectronics Corporation",
     "sector": "Technology",
-    "ebit": 49610730000,
+    "ebit": 47332179000,
     "total_assets": 578996009000,
     "total_current_assets": 204783258000,
     "total_current_liabilities": 87598137000,
     "intangible_assets": 4715697000,
     "goodwill": 27179000,
-    "fetched_at": "2026-11-10T20:47:01.131191Z"
+    "fetched_at": "2026-12-12T06:56:15.039985Z"
   },
   "OKE": {
     "symbol": "OKE",
@@ -3747,13 +3747,13 @@
     "symbol": "TER",
     "name": "Teradyne, Inc.",
     "sector": "Technology",
-    "ebit": 684033000,
+    "ebit": 644410000,
     "total_assets": 4170252999,
     "total_current_assets": 1935954000,
     "total_current_liabilities": 1101861000,
     "intangible_assets": 51271000,
     "goodwill": 521019000,
-    "fetched_at": "2026-11-10T20:46:59.321893Z"
+    "fetched_at": "2026-12-12T06:56:12.847090Z"
   },
   "ARGX": {
     "symbol": "ARGX",
@@ -3765,7 +3765,7 @@
     "total_current_liabilities": 1320186000,
     "intangible_assets": 272103000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:46:01.286849Z"
+    "fetched_at": "2026-12-12T06:56:10.367618Z"
   },
   "AME": {
     "symbol": "AME",
@@ -3867,13 +3867,13 @@
     "symbol": "TAK",
     "name": "Takeda Pharmaceutical Company Limited",
     "sector": "Healthcare",
-    "ebit": 655016835000,
+    "ebit": 5768000000,
     "total_assets": 15520135742000,
     "total_current_assets": 3103907030000,
     "total_current_liabilities": 2440067279000,
     "intangible_assets": 3434178285000,
     "goodwill": 5834204650000,
-    "fetched_at": "2026-11-10T20:45:41.907872Z"
+    "fetched_at": "2026-12-12T06:56:12.017539Z"
   },
   "EBAY": {
     "symbol": "EBAY",
@@ -4167,13 +4167,13 @@
     "symbol": "MCHP",
     "name": "Microchip Technology Incorporated",
     "sector": "Technology",
-    "ebit": 711400000,
+    "ebit": 483400000,
     "total_assets": 14370100000,
     "total_current_assets": 2377600000,
     "total_current_liabilities": 1136300000,
     "intangible_assets": 2033400000,
     "goodwill": 6695500000,
-    "fetched_at": "2026-11-10T20:47:22.996093Z"
+    "fetched_at": "2026-12-12T06:56:16.309779Z"
   },
   "CRWV": {
     "symbol": "CRWV",
@@ -4785,7 +4785,7 @@
     "total_current_liabilities": 440562637000,
     "intangible_assets": 19134656000,
     "goodwill": 6605003000,
-    "fetched_at": "2026-11-10T20:47:39.085883Z"
+    "fetched_at": "2026-12-12T06:56:23.458852Z"
   },
   "RDDT": {
     "symbol": "RDDT",
@@ -5085,7 +5085,7 @@
     "total_current_liabilities": 173422000000,
     "intangible_assets": 64000000,
     "goodwill": 8465000000,
-    "fetched_at": "2026-11-10T20:47:29.942731Z"
+    "fetched_at": "2026-12-12T06:56:22.605239Z"
   },
   "HSY": {
     "symbol": "HSY",
@@ -5109,7 +5109,7 @@
     "total_current_liabilities": 0,
     "intangible_assets": 3952482000,
     "goodwill": 900742000,
-    "fetched_at": "2026-11-10T20:47:20.262290Z"
+    "fetched_at": "2026-12-12T06:56:18.842765Z"
   },
   "MDLN": {
     "symbol": "MDLN",
@@ -5163,13 +5163,13 @@
     "symbol": "MLM",
     "name": "Martin Marietta Materials, Inc.",
     "sector": "Basic Materials",
-    "ebit": 1517000000,
+    "ebit": 1455000000,
     "total_assets": 18711000000,
     "total_current_assets": 3193000000,
     "total_current_liabilities": 895000000,
     "intangible_assets": 459000000,
     "goodwill": 3614000000,
-    "fetched_at": "2026-11-10T20:47:30.845436Z"
+    "fetched_at": "2026-12-12T06:56:13.265059Z"
   },
   "SHG": {
     "symbol": "SHG",
@@ -5253,7 +5253,7 @@
     "total_current_liabilities": 155740800000,
     "intangible_assets": 0,
     "goodwill": 712900000,
-    "fetched_at": "2026-11-10T20:47:26.317036Z"
+    "fetched_at": "2026-12-12T06:56:22.183230Z"
   },
   "CPNG": {
     "symbol": "CPNG",
@@ -5284,12 +5284,12 @@
     "name": "Centene Corp.",
     "sector": "Healthcare",
     "ebit": -6415375000,
-    "total_assets": 77661000000,
-    "total_current_assets": 35993000000,
-    "total_current_liabilities": 21476000000,
+    "total_assets": 76747000000,
+    "total_current_assets": 40370000000,
+    "total_current_liabilities": 36696000000,
     "intangible_assets": 4530000000,
     "goodwill": 10835000000,
-    "fetched_at": "2026-11-10T20:47:11.277299Z"
+    "fetched_at": "2026-12-12T06:56:19.257678Z"
   },
   "ALC": {
     "symbol": "ALC",
@@ -5307,25 +5307,25 @@
     "symbol": "RYAAY",
     "name": "Ryanair Holdings plc",
     "sector": "Industrials",
-    "ebit": 2459200000,
+    "ebit": 2343300000,
     "total_assets": 19747700000,
     "total_current_assets": 7744900000,
     "total_current_liabilities": 8572800000,
     "intangible_assets": 146400000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:29.057075Z"
+    "fetched_at": "2026-12-12T06:56:17.160085Z"
   },
   "RJF": {
     "symbol": "RJF",
     "name": "Raymond James Financial, Inc.",
     "sector": "Financial Services",
     "ebit": 4823000000,
-    "total_assets": 155000000,
-    "total_current_assets": 0,
-    "total_current_liabilities": 0,
-    "intangible_assets": 0,
-    "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:25.412836Z"
+    "total_assets": 94430000000,
+    "total_current_assets": 19884000000,
+    "total_current_liabilities": 1010000000,
+    "intangible_assets": 1048000000,
+    "goodwill": 1890000000,
+    "fetched_at": "2026-12-12T06:56:20.083246Z"
   },
   "UI": {
     "symbol": "UI",
@@ -5361,7 +5361,7 @@
     "total_current_liabilities": 11020907000,
     "intangible_assets": 1663966000,
     "goodwill": 12113914000,
-    "fetched_at": "2026-11-10T20:47:12.177498Z"
+    "fetched_at": "2026-12-12T06:56:18.018173Z"
   },
   "CHT": {
     "symbol": "CHT",
@@ -5421,7 +5421,7 @@
     "total_current_liabilities": 14440200000,
     "intangible_assets": 4764394000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:35.304692Z"
+    "fetched_at": "2026-12-12T06:56:21.323623Z"
   },
   "ZTS": {
     "symbol": "ZTS",
@@ -5445,7 +5445,7 @@
     "total_current_liabilities": 3907000000,
     "intangible_assets": 0,
     "goodwill": 411000000,
-    "fetched_at": "2026-11-10T20:47:31.735904Z"
+    "fetched_at": "2026-12-12T06:56:19.667966Z"
   },
   "DTE": {
     "symbol": "DTE",
@@ -5463,13 +5463,13 @@
     "symbol": "VG",
     "name": "Venture Global, Inc.",
     "sector": "Energy",
-    "ebit": 4817000000,
+    "ebit": 4666000000,
     "total_assets": 53446000000,
     "total_current_assets": 4040000000,
     "total_current_liabilities": 4344000000,
     "intangible_assets": 209000000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:34.408317Z"
+    "fetched_at": "2026-12-12T06:56:23.022038Z"
   },
   "VEEV": {
     "symbol": "VEEV",
@@ -5493,7 +5493,7 @@
     "total_current_liabilities": 2066300000,
     "intangible_assets": 4240300000,
     "goodwill": 8484100000,
-    "fetched_at": "2026-11-10T20:47:21.173115Z"
+    "fetched_at": "2026-12-12T06:56:15.896883Z"
   },
   "DTW": {
     "symbol": "DTW",
@@ -5529,7 +5529,7 @@
     "total_current_liabilities": 1708000000,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:37.177424Z"
+    "fetched_at": "2026-12-12T06:56:21.749625Z"
   },
   "LVS": {
     "symbol": "LVS",
@@ -5553,7 +5553,7 @@
     "total_current_liabilities": 16657000000,
     "intangible_assets": 819000000,
     "goodwill": 6872000000,
-    "fetched_at": "2026-11-10T20:47:36.263372Z"
+    "fetched_at": "2026-12-12T06:56:20.506177Z"
   },
   "EQT": {
     "symbol": "EQT",
@@ -5565,19 +5565,19 @@
     "total_current_liabilities": 2484841000,
     "intangible_assets": 200486000,
     "goodwill": 2062462000,
-    "fetched_at": "2026-11-10T20:47:23.890837Z"
+    "fetched_at": "2026-12-12T06:56:17.577945Z"
   },
   "EXR": {
     "symbol": "EXR",
     "name": "Extra Space Storage Inc.",
     "sector": "Real Estate",
-    "ebit": 1699229000,
+    "ebit": 1536027000,
     "total_assets": 29264046000,
     "total_current_assets": 1787566000,
     "total_current_liabilities": 1393113000,
     "intangible_assets": 182404000,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:19.359559Z"
+    "fetched_at": "2026-12-12T06:56:14.609871Z"
   },
   "EL": {
     "symbol": "EL",
@@ -5601,7 +5601,7 @@
     "total_current_liabilities": 2476000000,
     "intangible_assets": 338000000,
     "goodwill": 3476000000,
-    "fetched_at": "2026-11-10T20:47:16.707488Z"
+    "fetched_at": "2026-12-12T06:56:16.732380Z"
   },
   "GFI": {
     "symbol": "GFI",
@@ -5613,7 +5613,7 @@
     "total_current_liabilities": 1699899150,
     "intangible_assets": 0,
     "goodwill": 0,
-    "fetched_at": "2026-11-10T20:47:15.746038Z"
+    "fetched_at": "2026-12-12T06:56:14.200661Z"
   },
   "KHC": {
     "symbol": "KHC",
@@ -5745,7 +5745,7 @@
     "total_current_liabilities": 1860100000,
     "intangible_assets": 2100100000,
     "goodwill": 8687600000,
-    "fetched_at": "2026-11-10T20:47:32.632659Z"
+    "fetched_at": "2026-12-12T06:56:18.432809Z"
   },
   "DOV": {
     "symbol": "DOV",
@@ -5823,13 +5823,13 @@
     "symbol": "RMD",
     "name": "ResMed Inc.",
     "sector": "Healthcare",
-    "ebit": 1908460000,
+    "ebit": 1919416000,
     "total_assets": 8965950000,
     "total_current_assets": 4324739000,
     "total_current_liabilities": 1395110000,
     "intangible_assets": 0,
     "goodwill": 3362312000,
-    "fetched_at": "2026-11-10T20:47:22.068184Z"
+    "fetched_at": "2026-12-12T06:56:13.669484Z"
   },
   "DXCM": {
     "symbol": "DXCM",
@@ -5841,7 +5841,7 @@
     "total_current_liabilities": 2142500000,
     "intangible_assets": 70800000,
     "goodwill": 24200000,
-    "fetched_at": "2026-11-10T20:47:33.520691Z"
+    "fetched_at": "2026-12-12T06:56:20.913577Z"
   },
   "CNP": {
     "symbol": "CNP",
