@@ -5037,7 +5037,7 @@
     "total_current_liabilities": 147099000000,
     "intangible_assets": 752000000,
     "goodwill": 5997000000,
-    "fetched_at": "2026-11-10T20:47:27.233643Z"
+    "fetched_at": "2026-12-15T11:11:23.018578Z"
   },
   "ACGL": {
     "symbol": "ACGL",
@@ -5397,7 +5397,7 @@
     "total_current_liabilities": 887008000,
     "intangible_assets": 142065000,
     "goodwill": 5291787000,
-    "fetched_at": "2026-11-10T20:47:18.481651Z"
+    "fetched_at": "2026-12-15T11:11:22.019333Z"
   },
   "NTAP": {
     "symbol": "NTAP",
@@ -5625,7 +5625,7 @@
     "total_current_liabilities": 8778000000,
     "intangible_assets": 37529000000,
     "goodwill": 22179000000,
-    "fetched_at": "2026-11-14T18:57:10.111344Z"
+    "fetched_at": "2026-12-15T11:11:21.032178Z"
   },
   "ATO": {
     "symbol": "ATO",
@@ -6405,7 +6405,7 @@
     "total_current_liabilities": 2961311000,
     "intangible_assets": 214355000,
     "goodwill": 1218098000,
-    "fetched_at": "2026-11-14T18:57:09.306190Z"
+    "fetched_at": "2026-12-15T11:11:18.908488Z"
   },
   "EP-PC": {
     "symbol": "EP-PC",
@@ -6946,5 +6946,17 @@
     "intangible_assets": 0,
     "goodwill": 7927000,
     "fetched_at": "2026-12-04T21:49:08.519223Z"
+  },
+  "SKYD": {
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
+    "sector": "Communication Services",
+    "ebit": -174000000,
+    "total_assets": 43342000000,
+    "total_current_assets": 13320000000,
+    "total_current_liabilities": 10599000000,
+    "intangible_assets": 6238000000,
+    "goodwill": 1600000000,
+    "fetched_at": "2026-12-15T11:11:20.036212Z"
   }
 }
