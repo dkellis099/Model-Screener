@@ -5061,7 +5061,7 @@
     "total_current_liabilities": 1287700000,
     "intangible_assets": 343900000,
     "goodwill": 1679900000,
-    "fetched_at": "2026-11-10T20:47:41.825773Z"
+    "fetched_at": "2026-12-17T18:50:29.436152Z"
   },
   "PPLC": {
     "symbol": "PPLC",
@@ -5121,7 +5121,7 @@
     "total_current_liabilities": 2490000000,
     "intangible_assets": 13893000000,
     "goodwill": 8079000000,
-    "fetched_at": "2026-11-16T23:13:20.416708Z"
+    "fetched_at": "2026-12-17T18:50:28.295804Z"
   },
   "VOD": {
     "symbol": "VOD",
@@ -6129,7 +6129,7 @@
     "total_current_liabilities": 37378999000000,
     "intangible_assets": 3241879000000,
     "goodwill": 807523000000,
-    "fetched_at": "2026-11-16T23:13:19.184482Z"
+    "fetched_at": "2026-12-17T18:50:25.874161Z"
   },
   "DG": {
     "symbol": "DG",
@@ -6237,7 +6237,7 @@
     "total_current_liabilities": 1198116000,
     "intangible_assets": 278910000,
     "goodwill": 739225000,
-    "fetched_at": "2026-11-16T23:13:21.580012Z"
+    "fetched_at": "2026-12-17T18:50:28.838498Z"
   },
   "LPLA": {
     "symbol": "LPLA",
@@ -6393,7 +6393,7 @@
     "total_current_liabilities": 468874000,
     "intangible_assets": 97651000,
     "goodwill": 136110000,
-    "fetched_at": "2026-11-16T23:13:23.923407Z"
+    "fetched_at": "2026-12-17T18:50:27.755233Z"
   },
   "ZS": {
     "symbol": "ZS",
@@ -6861,7 +6861,7 @@
     "total_current_liabilities": 939000000,
     "intangible_assets": 5102000000,
     "goodwill": 7025000000,
-    "fetched_at": "2026-11-16T23:13:25.095584Z"
+    "fetched_at": "2026-12-17T18:50:29.908829Z"
   },
   "ANT": {
     "symbol": "ANT",
@@ -6958,5 +6958,17 @@
     "intangible_assets": 6238000000,
     "goodwill": 1600000000,
     "fetched_at": "2026-12-15T11:11:20.036212Z"
+  },
+  "LSCC": {
+    "symbol": "LSCC",
+    "name": "Lattice Semiconductor Corporation",
+    "sector": "Technology",
+    "ebit": 13641000,
+    "total_assets": 883120000,
+    "total_current_assets": 363874000,
+    "total_current_liabilities": 117673000,
+    "intangible_assets": 4143000,
+    "goodwill": 315358000,
+    "fetched_at": "2026-12-17T18:50:30.358355Z"
   }
 }
