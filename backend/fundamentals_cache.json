@@ -6507,13 +6507,13 @@
     "symbol": "HPQ",
     "name": "HP Inc.",
     "sector": "Technology",
-    "ebit": 3174000000,
-    "total_assets": 41769000000,
-    "total_current_assets": 22453000000,
-    "total_current_liabilities": 29258000000,
-    "intangible_assets": 1012000000,
-    "goodwill": 8706000000,
-    "fetched_at": "2026-11-24T01:29:09.875473Z"
+    "ebit": 3040000000,
+    "total_assets": 47553000000,
+    "total_current_assets": 28431000000,
+    "total_current_liabilities": 35227000000,
+    "intangible_assets": 750000000,
+    "goodwill": 8724000000,
+    "fetched_at": "2026-12-24T19:47:11.079215Z"
   },
   "RPRX": {
     "symbol": "RPRX",
