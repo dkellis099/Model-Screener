@@ -5853,7 +5853,7 @@
     "total_current_liabilities": 6260000000,
     "intangible_assets": 0,
     "goodwill": 3550000000,
-    "fetched_at": "2026-11-29T21:33:56.150674Z"
+    "fetched_at": "2026-12-30T23:48:35.518486Z"
   },
   "TPL": {
     "symbol": "TPL",
@@ -6213,7 +6213,7 @@
     "total_current_liabilities": 703741000,
     "intangible_assets": 50477000,
     "goodwill": 511297000,
-    "fetched_at": "2026-11-29T21:33:55.481523Z"
+    "fetched_at": "2026-12-30T23:48:34.537582Z"
   },
   "VRSK": {
     "symbol": "VRSK",
@@ -6615,13 +6615,13 @@
     "symbol": "FFIV",
     "name": "F5, Inc.",
     "sector": "Technology",
-    "ebit": 791433000,
-    "total_assets": 6319492000,
-    "total_current_assets": 2481678000,
-    "total_current_liabilities": 1612581000,
-    "intangible_assets": 96266000,
-    "goodwill": 2443882000,
-    "fetched_at": "2026-10-09T19:16:33.892588Z"
+    "ebit": 855846000,
+    "total_assets": 7062128000,
+    "total_current_assets": 3145604000,
+    "total_current_liabilities": 1817574000,
+    "intangible_assets": 0,
+    "goodwill": 2482618000,
+    "fetched_at": "2026-12-30T23:48:34.994547Z"
   },
   "DUKU": {
     "symbol": "DUKU",
