@@ -6970,5 +6970,17 @@
     "intangible_assets": 4143000,
     "goodwill": 315358000,
     "fetched_at": "2026-12-17T18:50:30.358355Z"
+  },
+  "IOT": {
+    "symbol": "IOT",
+    "name": "Samsara Inc.",
+    "sector": "Technology",
+    "ebit": 906000,
+    "total_assets": 2540674000,
+    "total_current_assets": 1507118000,
+    "total_current_liabilities": 917038000,
+    "intangible_assets": 0,
+    "goodwill": 0,
+    "fetched_at": "2026-12-31T20:47:35.617225Z"
   }
 }
